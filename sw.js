@@ -1,5 +1,5 @@
 // Cache version — bump this to force all clients to update
-const CACHE = 'factsPH-v20261112b';
+const CACHE = 'factsPH-v20261206';
 
 const STATIC = [
   '/manifest.json',

@@ -297,6 +297,11 @@ header{padding:48px 18px 0;position:sticky;top:0;background:rgba(255,255,255,0.9
 .srch-foot{text-align:center;margin-top:10px;font-size:calc(13px*var(--ts,1));color:var(--muted);font-style:italic}
 .srch-result .listen-btn{margin-bottom:12px}
 .listen-all-wrap{padding:4px 12px 10px}
+.trials{display:grid;gap:8px;padding:0 12px 8px}
+.trials[hidden]{display:none}
+.trials button{display:block;text-align:left;width:100%;background:#fff;border:1px solid var(--border2);border-left:6px solid var(--text);border-radius:12px;padding:10px 12px;font-family:var(--fb);color:var(--text);cursor:pointer;min-height:56px}
+.trials b{display:block;font-size:calc(16px*var(--ts,1));font-weight:800}
+.trials span{display:block;font-size:calc(14px*var(--ts,1));color:var(--muted2);line-height:1.45;margin-top:2px}
 .el-alert{display:block;width:calc(100% - 24px);margin:4px 12px 8px;text-align:left;border:1px solid var(--gold);background:var(--s1);border-left:5px solid var(--gold);border-radius:10px;padding:10px 12px;font-family:var(--fb);font-size:calc(15px*var(--ts,1));line-height:1.45;color:var(--text);cursor:pointer;box-shadow:0 1px 4px rgba(0,0,0,.06)}
 .el-alert[hidden]{display:none}
 .el-alert .go{display:block;margin-top:4px;color:var(--gold);font-weight:700}
@@ -422,6 +427,7 @@ header{padding-top:max(20px,env(safe-area-inset-top));background:rgba(255,255,25
 </div>
 
 <button class="el-alert" id="el-alert" hidden onclick="openNewSurvey()"></button>
+<div class="trials" id="trials" hidden></div>
 <div class="listen-all-wrap"><button class="listen-all" id="listen-all" onclick="listenAll()" hidden>🔊 Listen to today's news</button></div>
 <script>if('speechSynthesis' in window)document.getElementById('listen-all').hidden=false;</script>
 
@@ -1613,6 +1619,17 @@ loadNews();
 <script src="/elections.js"></script>
 <script>
 // "New survey" alert: shown until the 2028 tab is opened on this device
+// Two shortcuts on the Brief: the VP impeachment trial and Duterte's ICC trial
+function syncTrials(){
+  const box=document.getElementById('trials'); if(!box) return;
+  const pick=T=>{ if(!T) return null; const f=(T.timeline||[]).filter(t=>t.future); const v=f.find(t=>/vote|verdict/i.test(t.text))||f[0]; return v; };
+  const cut=t=>t.length>90?t.slice(0,88).replace(/\s+\S*$/,'')+'…':t;
+  const md=d=>new Date(d+'T00:00:00').toLocaleDateString('en-PH',{month:'short',day:'numeric'});
+  const items=[];
+  if(typeof EL_TRIAL!=='undefined'&&EL_TRIAL){ const n=pick(EL_TRIAL); items.push(`<button onclick="FactsElections.openAt('trial','stand')"><b>VP Sara Duterte’s impeachment trial</b><span>${n?`Next: ${md(n.date)}. ${cut(n.text)}`:'Where it stands, the evidence and surveys'}</span></button>`); }
+  if(typeof EL_ICC!=='undefined'&&EL_ICC){ const n=pick(EL_ICC); items.push(`<button onclick="FactsElections.openAt('icc','stand')"><b>Rodrigo Duterte’s ICC trial</b><span>${n?`Next: ${md(n.date)}. ${cut(n.text)}`:'Where it stands, the evidence and surveys'}</span></button>`); }
+  box.innerHTML=items.join(''); box.hidden=!items.length;
+}
 function syncSurveyAlert(){
   const n=window.FactsElections&&FactsElections.newSurvey&&FactsElections.newSurvey();
   const a=document.getElementById('el-alert'), nav=document.getElementById('nav-elections');
@@ -1625,6 +1642,7 @@ function syncSurveyAlert(){
 function openNewSurvey(){ showView('elections'); if(window.FactsElections) FactsElections.go('overview'); }
 window.onElectionsSeen=syncSurveyAlert;
 syncSurveyAlert();
+syncTrials();
 </script>
 <script>
 if('serviceWorker' in navigator){

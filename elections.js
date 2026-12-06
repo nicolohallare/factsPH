@@ -272,6 +272,52 @@ const EL_TRIAL = {
     'After Duterte testified, lead prosecutor Rep. Gerville Luistro said her testimony strengthened the case, calling it “a story, not documents” because she offered no papers to back her explanations; she said properties Duterte described as gifts from her parents appear in her SALNs as purchases with acquisition costs, and that Duterte’s acknowledged stake in GenCorp confirmed an earlier prosecution claim. Luistro also called “suspicious” the timing of an amended SALN Duterte filed on June 26, a day after the pre-trial conference, saying prosecutors had “zero knowledge” of it. Palace press officer Claire Castro said Duterte chose to play the victim instead of answering the allegations. Philstar (December 6) reports the court is expected to rule on the admissibility of the defense’s evidence on December 15, the day after the formal offer is due.',
     'Still pending at the Supreme Court: a petition by Sens. Robin Padilla and Bong Go against the 14-vote rule. The Court has asked for comments but has not stopped the trial. Duterte has also asked the Court to void the September 23 ruling and restore the 16-vote threshold, in a petition for certiorari and prohibition that seeks a temporary restraining order or status quo ante order; it argues the court “crafted a new rule in the middle of trial to operate only against the Petitioner” (Philstar, December 2). Her spokesperson Paolo Panelo confirmed the petition on December 2 and said that without a restraining order the court can proceed to judgment (Daily Tribune). SunStar quotes Panelo as saying it was filed on November 6; other reports we opened give no filing date. On December 3 the Supreme Court en banc released a resolution ordering the Senate and the House to comment on Duterte’s petition and on her requests for a status quo ante order, restraining order and injunction within a non-extendible five days from notice; it granted no relief and has not ruled on the merits (Philstar, The Filipino Times). The Office of the Solicitor General said it received the resolution on December 2 and that comments are due Monday, December 7 (The Filipino Times).',
   ],
+  // Each card: the question, what each side says (attributed), and what witnesses/documents showed, as reported.
+  evidence: [
+    { q: 'Did her wealth grow beyond what she declared?',
+      pros: ['The House prosecutors say Duterte and her husband have at least ₱817.87 million in assets and income they cannot explain from her declared earnings.'],
+      def: ['Duterte testified on December 4 that there are questions about her SALN that only she and her husband can answer, and that she had always said she would answer “in the proper forum.”',
+            'Lead prosecutor Gerville Luistro says she described some properties as gifts from her parents; Luistro says the same properties appear in her SALNs as purchases with acquisition costs.'],
+      record: ['Presiding officer Chiz Escudero noted the couple’s joint SALN net worth for 2022–2025 was ₱336 million, while Anti-Money Laundering Council (AMLC) records show ₱424 million in bank transactions for the same years. For 2007–2025: ₱840 million declared against ₱4.4 billion in transactions.',
+               'Duterte filed an amended SALN on June 26, a day after the pre-trial conference. Prosecutors call the timing “suspicious.”'],
+      src: [['GMA, Nov 25', 'https://www.gmanetwork.com/news/topstories/nation/1010773/house-leaders-vp-sara-s-survey-scores-not-a-pass-for-unexplained-wealth/story/'],
+            ['GMA, Dec 4', 'https://www.gmanetwork.com/news/topstories/nation/1011657/sara-duterte-on-why-she-testified-in-trial-there-are-questions-only-i-can-answer/story/'],
+            ['Philstar, Dec 6', 'https://www.philstar.com/headlines/2026/12/06/2574948/sara-strengthened-impeach-case-prosecutors-claim'],
+            ['Reuters via BusinessDay, Nov 9', 'https://www.businessday.co.za/world/2026-11-09-explainer-where-does-philippine-vp-sara-dutertes-impeachment-trial-stand/']] },
+    { q: 'Cale88 Foods, her husband’s banana-chip company',
+      pros: ['Cale88 reported about ₱208 million in sales for 2022–2025, but AMLC records show about ₱776 million in money sent to it from abroad. Prosecutors say the gap points to possible tax fraud.'],
+      def: ['A Bureau of Customs deputy commissioner testified that Cale88 exported banana chips to China, Russia and other countries: ₱26 million in 2023, ₱167 million in 2024, ₱43.9 million in 2025. “These documents prove actual exportation of goods.”',
+            'Former co-owner Dr. Lourdes Lebosada said buyers abroad may have paid the company, and that she and Mans Carpio sold the loss-making firm in October 2025 for ₱12 million.'],
+      record: ['82 export shipments went through the low-risk “yellow lane” and were not physically inspected. Asked about export volumes versus the firm’s capital, the Customs official said, “It seems that the numbers don’t match.”',
+               'Sen. Risa Hontiveros noted Cale88 declared ₱238 million in remittances to Customs, about ₱500 million less than the ₱776 million in AMLC records.',
+               'The October 2025 sale contract was not notarized. Lebosada confirmed about US$90,000 (₱5.7 million) came from Kazakhstan.'],
+      src: [['Manila Times, Nov 22', 'https://www.manilatimes.net/2026/11/22/news/cale88-opens-up-vp-to-tax-fraud-charges/2475549'],
+            ['GMA, Dec 1', 'https://www.gmanetwork.com/news/topstories/nation/1011372/sara-duterte-impeachment-trial-day-46-cale88-s-exports-to-china-confirmed/story/'],
+            ['GMA, Dec 2', 'https://www.gmanetwork.com/news/topstories/nation/1011495/sara-duterte-impeachment-trial-day-47-cale88-s-financial-controversies-highlighted/story/'],
+            ['GMA, Dec 3', 'https://www.gmanetwork.com/news/topstories/nation/1011510/live-updates-sara-duterte-impeachment-trial-dec-3-2026/story/']] },
+    { q: 'Income from a Jollibee branch (GenCorp)',
+      pros: ['Prosecutors say Duterte’s own testimony about her stake in GenCorp confirmed what they had alleged.'],
+      def: ['A GenCorp lawyer testified that Duterte received ₱2.14 million in 2022–2025 as returns on an investment in a Jollibee branch in Davao City.'],
+      record: ['The witness admitted there were no written records of the amount or the terms of the investment.'],
+      src: [['GMA, Nov 11', 'https://gmanetwork.com/news/topstories/nation/1009172/vp-sara-impeachment-trial-future-defense-witnesses-could-fill-in-gaps-says-poa/story'],
+            ['Philstar, Dec 6', 'https://www.philstar.com/headlines/2026/12/06/2574948/sara-strengthened-impeach-case-prosecutors-claim']] },
+    { q: 'Bank records',
+      pros: ['Prosecutors said they wanted to question a BPI official about records suggesting dollar accounts.'],
+      def: ['The defense dropped all 16 of the bank officials it had listed as witnesses.'],
+      record: ['No bank official testified for the defense.'],
+      src: [['Philstar, Nov 13', 'https://philstar.com/headlines/2026/11/13/2569871/sara-dutertes-defense-drops-all-16-bank-witnesses-trial']] },
+    { q: 'Money from businessman Sammy Uy',
+      pros: ['The prosecution asked her about money from Samuel “Sammy” Uy.'],
+      def: ['Duterte testified she has known Uy since childhood but denied receiving any manager’s check or money from him.'],
+      record: [],
+      src: [['GMA, Dec 4', 'https://www.gmanetwork.com/news/topstories/nation/1011666/sara-duterte-denies-receiving-money-from-sammy-uy/story/']] },
+  ],
+  // Short version for the top of the screen; `details` below is the full day-by-day log.
+  brief: [
+    'One charge is left: unexplained wealth. Prosecutors dropped the other three on October 13.',
+    'Duterte testified for nearly 11 hours on December 4, and the defense then rested.',
+    'Duterte has asked the Supreme Court to bring back the 16-vote rule. The Court asked the Senate and House to comment by December 7 and has not stopped the trial.',
+  ],
   stageSrc: [['Philstar, Dec 6 (prosecution on testimony; Dec 15 ruling on evidence)', 'https://www.philstar.com/headlines/2026/12/06/2574948/sara-strengthened-impeach-case-prosecutors-claim'],
              ['PNA, Dec 4 (defense rests; Dec 17 vote)', 'https://www.pna.gov.ph/article/senate-court-sets-tentative-dec-17-vote-on-vp-sara-impeachment'],
              ['GMA, Dec 4 (verdict eyed Dec 17)', 'https://www.gmanetwork.com/news/topstories/nation/1011719/impeachment-court-eyes-verdict-in-sara-duterte-trial-on-dec-17/story/'],
@@ -416,6 +462,107 @@ const EL_TRIAL = {
     { date: '2026-12-15', text: 'Court expected to rule on the admissibility of the defense’s evidence (Philstar).', src: 'https://www.philstar.com/headlines/2026/12/06/2574948/sara-strengthened-impeach-case-prosecutors-claim', future: true },
     { date: '2026-12-16', text: 'Closing arguments, 3 p.m. (tentative).', src: 'https://www.pna.gov.ph/article/senate-court-sets-tentative-dec-17-vote-on-vp-sara-impeachment', future: true },
     { date: '2026-12-17', text: 'Senator-judges vote, 10 a.m. (tentative); 14 of 20 votes needed to convict.', src: 'https://www.gmanetwork.com/news/topstories/nation/1011719/impeachment-court-eyes-verdict-in-sara-duterte-trial-on-dec-17/story/', future: true },
+  ],
+};
+
+// Former President Rodrigo Duterte's crimes-against-humanity trial at the International Criminal Court.
+// Same shape as EL_TRIAL. Keep claims attributed; never present an allegation as a finding.
+const EL_ICC = {
+  asOf: '2026-12-06',
+  stage: 'The trial opened on November 30 in The Hague. Duterte pleaded not guilty, and the prosecution is presenting its first witnesses.',
+  brief: [
+    'He faces three counts of crimes against humanity (murder and attempted murder) over drug-war killings from 2011 to 2019, when he was Davao City mayor and then president.',
+    'Prosecutors plan to call about 100 witnesses. The trial is expected to run well into 2027; a verdict is unlikely before 2028.',
+    'He has been in ICC detention in The Hague since his arrest in March 2025. On October 8 the judges found him fit to stand trial and denied his request for release.',
+  ],
+  stageSrc: [['Al Jazeera, Nov 30', 'https://aljazeera.com/news/2026/11/30/ex-philippine-leader-duterte-pleads-not-guilty-at-icc-trial'],
+             ['The Star, Nov 24 (100 witnesses)', 'https://www.thestar.com.my/aseanplus/aseanplus-news/2026/11/24/around-100-prosecution-witnesses-to-testify-in-ex-philippine-president-rodrigo-duterte-icc-trial'],
+             ['Al Jazeera, Oct 8 (fit for trial)', 'https://www.aljazeera.com/news/2026/10/8/philippines-ex-president-duterte-fit-to-stand-trial-icc-rules'],
+             ['Coalition for the ICC (charges confirmed)', 'https://www.coalitionfortheicc.org/news/philippines-icc-confirms-jurisdiction-and-charges-case-against-duterte']],
+  charges: [
+    { title: 'Count 1: Davao, 2013–2016', text: 'Killings in and around Davao City while he was mayor, which prosecutors link to the “Davao Death Squad.” As filed: 19 victims in 9 incidents.' },
+    { title: 'Count 2: “High-value targets,” 2016–2017', text: 'Killings of people labeled high-value drug targets in his first year as president. As filed: 14 victims in 5 incidents.' },
+    { title: 'Count 3: Barangay clearance operations, 2016–2018', text: 'Killings and attempted killings in barangay anti-drug operations, mostly of drug users and small-time pushers. As filed: 45 victims.' },
+  ],
+  chargesNote: 'The charges use a sample of cases, not every death in the drug war. At the trial’s opening, reports put the total at more than 80 murders plus 2 attempted murders (outlets give 84 or 85 murders). The counts above are from the charge sheet as reported in September 2025. Conviction carries up to life in prison.',
+  chargesSrc: [['Philstar, Sep 23, 2025', 'https://www.philstar.com/headlines/2025/09/23/2474854/3-counts-crimes-breaking-down-iccs-charges-against-duterte'],
+               ['Foreign Policy, Dec 2', 'https://foreignpolicy.com/2026/12/02/duterte-icc-trial-philippines-war-on-drugs/'],
+               ['Inquirer, Dec 3', 'https://globalnation.inquirer.net/351235/rodrigo-dutertes-kill-remarks-not-rhetoric-ressa']],
+  numbers: [
+    ['6,252', 'deaths acknowledged by the police'],
+    ['8,320', 'killings documented by the Truth Commission, 2016–2022, as a minimum count'],
+    ['12,000–30,000', 'deaths estimated by ICC prosecutors and rights groups, 2016–2019'],
+    ['500+', 'victims allowed to take part in the trial through their lawyers'],
+  ],
+  numbersSrc: [['Al Jazeera, Nov 30', 'https://aljazeera.com/news/2026/11/30/ex-philippine-leader-duterte-pleads-not-guilty-at-icc-trial'],
+               ['Daily Tribune, Dec 3', 'https://tribune.net.ph/2026/12/03/ressa-no-firsthand-account-of-killings'],
+               ['The Star, Nov 24', 'https://www.thestar.com.my/aseanplus/aseanplus-news/2026/11/24/around-100-prosecution-witnesses-to-testify-in-ex-philippine-president-rodrigo-duterte-icc-trial']],
+  evidence: [
+    { q: 'Was there a plan to kill?',
+      pros: ['Senior trial lawyer Julian Nicholls said death squads that Duterte created, funded and armed carried out the killings, and that hired killers acted only after his personal approval. “It was not a war of any kind, but deliberate mass killings.”',
+             'Prosecutors cite his own words, including “I have a death squad,” a claim that he toasted with champagne when the Davao squad was formed, and video of a December 2013 daytime triple murder at Agdao market.'],
+      def: ['Defense lawyer Peter Haynes said there was no state-wide policy and no widespread or systematic attack: life “went on as normal,” and “Rodrigo Duterte was not attacking the civilian population.”',
+            'The defense says he cannot be held responsible for killings attributed to police and armed groups.'],
+      record: ['In April 2026 the pre-trial judges found “substantial grounds” to believe he committed the crimes charged and sent the case to trial. That is the standard for a trial to go ahead, not a verdict.'],
+      src: [['Interaksyon (Philstar), Nov 30', 'https://interaksyon.philstar.com/politics-issues/2026/11/30/322742/duterte-pleads-not-guilty-at-icc-trial/'],
+            ['AP via WSB-TV, Dec 1', 'https://www.wsbtv.com/news/world/duterte-defense/CFV5OKV5RI5DTPBS2L2KLCO5KE/'],
+            ['JURIST, Apr 2026', 'https://www.jurist.org/news/2026/04/icc-confirms-charges-against-philippines-ex-president-duterte/']] },
+    { q: 'Were his “kill” remarks orders or just talk?',
+      pros: ['First witness Maria Ressa, a journalist, testified that his remarks “wasn’t rhetoric” and that killings followed them.'],
+      def: ['The defense says phrases like “I will kill you” are common in Visayan and Cebuano speech (“bugalbugal”) and do not show intent to murder.',
+            'The defense has asked the court to bar Ressa from giving expert opinions, saying she lacks the expertise and is not impartial.'],
+      record: ['Under cross-examination Ressa said she did not personally witness the killings or visit the crime scenes; her account relies on other journalists and sources. The court has not ruled on the request to limit her testimony, as of December 5.'],
+      src: [['Inquirer, Dec 3', 'https://globalnation.inquirer.net/351235/rodrigo-dutertes-kill-remarks-not-rhetoric-ressa'],
+            ['Daily Tribune, Dec 3', 'https://tribune.net.ph/2026/12/03/ressa-no-firsthand-account-of-killings'],
+            ['Daily Tribune, Dec 5', 'https://tribune.net.ph/2026/12/05/duterte-defense-challenges-ressas-qualifications-as-icc-expert-witness'],
+            ['Philstar, Dec 1', 'https://www.philstar.com/headlines/2026/12/01/2573806/start-duterte-trial-marks-beginning-true-justice']] },
+    { q: 'Can the ICC try him after the Philippines left?',
+      pros: ['Prosecutors say the court can try crimes committed while the Philippines was still a member.'],
+      def: ['The defense argues the case belongs in the Philippines and “should not be here.”'],
+      record: ['The Philippines’ withdrawal took effect on March 17, 2019. On April 22, 2026 the ICC Appeals Chamber ruled the court can try crimes committed before then. The charges cover November 2011 to March 16, 2019.'],
+      src: [['Coalition for the ICC', 'https://www.coalitionfortheicc.org/news/philippines-icc-confirms-jurisdiction-and-charges-case-against-duterte'],
+            ['AP via WSB-TV, Dec 1', 'https://www.wsbtv.com/news/world/duterte-defense/CFV5OKV5RI5DTPBS2L2KLCO5KE/']] },
+    { q: 'Is he well enough to stand trial?',
+      pros: [],
+      def: ['His lawyers argued serious memory loss leaves him unable to follow the case or recall the past.'],
+      record: ['On October 8, 2026, after independent medical experts examined him, the judges found him fit to stand trial and able to “effectively exercise his fair trial rights.”'],
+      src: [['Al Jazeera, Oct 8', 'https://www.aljazeera.com/news/2026/10/8/philippines-ex-president-duterte-fit-to-stand-trial-icc-rules']] },
+  ],
+  outcomes: [
+    'If convicted: up to life in prison. Either side can appeal.',
+    'If acquitted: he is released. The prosecution can appeal.',
+    'A verdict is unlikely before 2028, so the case will still be running during the 2028 campaign.',
+  ],
+  outcomesSrc: [['Interaksyon (Philstar), Nov 30', 'https://interaksyon.philstar.com/politics-issues/2026/11/30/322742/duterte-pleads-not-guilty-at-icc-trial/']],
+  opinion: [
+    { pollster: 'Momentum Research', start: '2026-10-16', end: '2026-10-19', n: 1401, moe: 2.6,
+      q: 'Should the ICC convict or acquit Rodrigo Duterte?', convict: 25.6, acquit: 35.2,
+      note: 'Too early to tell 29, unsure 7.6, declined 2.5. Mindanao: acquit 60, convict 6. NCR: acquit 44, convict 25. Visayas: convict 37. Not commissioned; face-to-face. Released December 1.',
+      src: [['Daily Guardian, Dec 1', 'https://www.dailyguardian.com.ph/blog/filipinos-split-on-dutertes-icc-verdict-as-trial-nears-momentum-research'],
+            ['Philstar, Dec 1', 'https://www.philstar.com/headlines/2026/12/01/2573806/start-duterte-trial-marks-beginning-true-justice']] },
+    { pollster: 'Momentum Research', start: '2026-10-16', end: '2026-10-19', n: 1401, moe: 2.6,
+      q: 'Do you agree with the ICC ruling that he is fit to stand trial?', convict: 53, acquit: 38, convictLbl: 'Agree', acquitLbl: 'Disagree',
+      note: 'Unsure/refused 9. Same survey: 78% say it is important that he personally face his trial; 16% say it is not. Mindanao: 30 agree, 57 disagree. Released November 24.',
+      src: [['Daily Guardian, Nov 24', 'https://www.dailyguardian.com.ph/blog/most-filipinos-agree-duterte-fit-for-icc-trial-survey-finds']] },
+    { pollster: 'SWS', start: '2025-09-24', end: '2025-09-30', n: 1500, moe: 3,
+      q: 'Should he be held accountable at the ICC for drug-war killings?', convict: 50, acquit: 32, convictLbl: 'Agree', acquitLbl: 'Disagree',
+      note: 'Undecided 15, don’t know enough 4. Agree: Visayas 54, Metro Manila 53, Balance Luzon 52, Mindanao 39. Commissioned by the Stratbase Group. Face-to-face. Released October 13, 2025.',
+      sponsor: 'Stratbase Group',
+      src: [['GMA News, Oct 13, 2025', 'https://www.gmanetwork.com/news/topstories/nation/962217/majority-of-filipinos-want-ex-pres-duterte-held-accountable-for-drug-war-sws/story/'],
+            ['SunStar, Oct 13, 2025', 'https://www.sunstar.com.ph/cebu/sws-50-percent-of-filipinos-want-duterte-to-face-icc-trial']] },
+  ],
+  timeline: [
+    { date: '2019-03-17', text: 'The Philippines’ withdrawal from the ICC takes effect, a year after it was filed.', src: 'https://www.coalitionfortheicc.org/news/philippines-icc-confirms-jurisdiction-and-charges-case-against-duterte' },
+    { date: '2025-03-12', text: 'Duterte is arrested in Manila on an ICC warrant and flown to The Hague.', src: 'https://www.thestar.com.my/aseanplus/aseanplus-news/2026/11/24/around-100-prosecution-witnesses-to-testify-in-ex-philippine-president-rodrigo-duterte-icc-trial' },
+    { date: '2025-09-23', text: 'The charges are made public: three counts of crimes against humanity.', src: 'https://www.philstar.com/headlines/2025/09/23/2474854/3-counts-crimes-breaking-down-iccs-charges-against-duterte' },
+    { date: '2026-04-22', text: 'Appeals Chamber rules the ICC can try crimes committed while the Philippines was a member.', src: 'https://www.coalitionfortheicc.org/news/philippines-icc-confirms-jurisdiction-and-charges-case-against-duterte' },
+    { date: '2026-04-23', text: 'Pre-trial judges unanimously confirm all charges and send the case to trial.', src: 'https://www.coalitionfortheicc.org/news/philippines-icc-confirms-jurisdiction-and-charges-case-against-duterte' },
+    { date: '2026-04-24', text: 'Trial Chamber III is formed: Judges Joanna Korner (presiding), Keebong Paek and Nicolas Guillou.', src: 'https://www.coalitionfortheicc.org/news/philippines-icc-confirms-jurisdiction-and-charges-case-against-duterte' },
+    { date: '2026-10-08', text: 'Judges find him fit to stand trial and deny his request for release.', src: 'https://www.aljazeera.com/news/2026/10/8/philippines-ex-president-duterte-fit-to-stand-trial-icc-rules' },
+    { date: '2026-11-30', text: 'Trial opens. Duterte: “I plead not guilty to all the three charges.”', src: 'https://interaksyon.philstar.com/politics-issues/2026/11/30/322742/duterte-pleads-not-guilty-at-icc-trial/' },
+    { date: '2026-12-01', text: 'Defense opening statement by Peter Haynes. First prosecution witness, journalist Maria Ressa, begins testifying.', src: 'https://www.wsbtv.com/news/world/duterte-defense/CFV5OKV5RI5DTPBS2L2KLCO5KE/' },
+    { date: '2026-12-03', text: 'Ressa finishes. The second witness, a former UN Special Rapporteur on extrajudicial killings (“P-1100”), takes the stand.', src: 'https://www.gmanetwork.com/news/topstories/nation/1011617/rodrigo-duterte-icc-trial-p-1100-is-second-to-take-prosecution-witness-stand/story/' },
+    { date: '2026-12-18', text: 'Court breaks for its year-end recess; about five witnesses are expected to testify before then.', src: 'https://www.thestar.com.my/aseanplus/aseanplus-news/2026/11/24/around-100-prosecution-witnesses-to-testify-in-ex-philippine-president-rodrigo-duterte-icc-trial', future: true },
   ],
 };
 
@@ -748,13 +895,42 @@ const EL = (() => {
   .tr-opbar{display:flex;height:30px;border-radius:6px;overflow:hidden;gap:2px;font-size:calc(13px*var(--ts,1));font-weight:700;color:#fff}
   .tr-opbar div{display:flex;align-items:center;justify-content:center;white-space:nowrap;min-width:0}
   .tr-opbar .cv{background:#2f6db5} .tr-opbar .aq{background:#b5562f} .tr-opbar .un{background:#e1e6ee;color:var(--muted2)}
+  .tr-q{font-size:calc(16px*var(--ts,1));font-weight:600;line-height:1.4;margin:4px 0 8px}
+  .tr-legend{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:calc(13px*var(--ts,1));color:var(--muted2);margin-top:6px}
+  .tr-legend i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:5px;vertical-align:-1px}
+  .tr-legend i.cv{background:#2f6db5} .tr-legend i.aq{background:#b5562f} .tr-legend i.un{background:#e1e6ee;border:1px solid var(--border2)}
+  .tr-lead{font-size:calc(14px*var(--ts,1));font-weight:600;margin-top:6px}
+  .tr-more{margin-top:6px;font-size:calc(14px*var(--ts,1));color:var(--muted2);line-height:1.55}
+  .tr-more summary{cursor:pointer;font-weight:600;color:var(--text);min-height:36px;display:flex;align-items:center}
+  .tr-hr{border:none;border-top:1px solid var(--border);margin:14px 0}
+  .tr-big{font-size:calc(24px*var(--ts,1));font-weight:800;letter-spacing:-.3px;margin:2px 0 6px}
+  .ev .el-h{margin-bottom:10px}
+  .ev-col{border-left:4px solid var(--border2);padding:2px 0 2px 12px;margin:0 0 12px}
+  .ev-col p{font-size:calc(15px*var(--ts,1));line-height:1.6;color:var(--muted2)}
+  .ev-col p+p{margin-top:6px}
+  .ev-col.pr{border-color:#2f6db5} .ev-col.df{border-color:#b5562f} .ev-col.rc{border-color:var(--sun)}
+  .ev-who{font-size:calc(14px*var(--ts,1));font-weight:800;color:var(--text);margin-bottom:4px}
+  .tr-next{background:var(--gold-dim);border-radius:10px;padding:10px 12px;margin-top:10px;font-size:calc(15px*var(--ts,1));line-height:1.5}
+  .tr-next div+div{margin-top:4px}
+  .tr-jump{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+  .tr-jump button{flex:1;min-height:46px;border-radius:999px;border:2px solid var(--text);background:#fff;color:var(--text);font-family:var(--fb);font-weight:700;font-size:calc(15px*var(--ts,1));cursor:pointer}
+  .tr-charge{padding:8px 0;border-bottom:1px solid var(--border)}
+  .tr-charge b{font-size:calc(16px*var(--ts,1))}
+  .tr-charge p{font-size:calc(15px*var(--ts,1));line-height:1.55;color:var(--muted2);margin-top:2px}
+  .tr-nums{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+  .tr-nums div{background:var(--s2);border-radius:10px;padding:10px}
+  .tr-nums b{display:block;font-size:calc(22px*var(--ts,1));font-weight:800}
+  .tr-nums span{font-size:calc(13px*var(--ts,1));color:var(--muted2);line-height:1.4}
+  .tr-log summary{cursor:pointer;font-weight:700;min-height:40px;display:flex;align-items:center}
+  .el-tabs.wrap{flex-wrap:wrap;overflow:visible}
+  .el-head{position:relative}
   /* civic look */
   .el-head{background:rgba(255,255,255,.97)}
   .el-title{font-weight:800;letter-spacing:-.4px;font-size:calc(24px*var(--ts,1))}
   .el-title em{font-style:normal;font-weight:800;color:var(--text)}
   .el-sub{font-style:normal}
-  .el-sec{background:var(--s2);border-color:var(--border);border-radius:999px}
-  .el-sec button{border-radius:999px;color:var(--muted2)}
+  .el-sec{background:var(--s2);border-color:var(--border);border-radius:16px;grid-template-columns:1fr 1fr}
+  .el-sec button{border-radius:12px;color:var(--muted2)}
   .el-sec button.on{background:var(--text);color:#fff;box-shadow:inset 0 -3px 0 var(--sun)}
   .el-tab{border-radius:999px;color:var(--text);font-weight:600}
   .el-tab.on{background:#fff;color:var(--text);border-color:var(--text);box-shadow:inset 0 -3px 0 var(--sun)}
@@ -780,7 +956,7 @@ const EL = (() => {
   panel.innerHTML = `<div class="el-wrap">
     <div class="el-head">
       <div class="el-top">
-        <div><div class="el-title">2028 <em>Race</em></div>
+        <div><div class="el-title">2028 race and trials</div>
         <div class="el-sub" id="el-sub"></div></div>
         <button class="el-x" aria-label="Close" onclick="showView('brief')">✕</button>
       </div>
@@ -809,19 +985,30 @@ const EL = (() => {
   const lastSeen = () => store.get('factsph-el-seen') || '';
   const isNew = p => new Date(EL.addedOn(p)).toISOString().slice(0, 10) > lastSeen();
 
-  const SECTIONS = [['president', 'President'], ['senate', 'Senate'], ['trial', 'VP Trial']];
+  const SECTIONS = [['president', 'President'], ['senate', 'Senate'], ['trial', 'VP trial'], ['icc', 'Duterte at ICC']];
+  // Sub-tabs inside Senate and the two trials
+  const SUBTABS = {
+    senate: [['magic', 'Magic 12'], ['surveys', 'The surveys'], ['how', 'How it works']],
+    trial: [['stand', 'Where it stands'], ['evidence', 'The evidence'], ['opinion', 'Public opinion'], ['timeline', 'Timeline']],
+    icc: [['stand', 'Where it stands'], ['evidence', 'The evidence'], ['opinion', 'Public opinion'], ['timeline', 'Timeline']],
+  };
+  const sub = { senate: 'magic', trial: 'stand', icc: 'stand' };
+  try { Object.assign(sub, JSON.parse(store.get('factsph-el-sub') || '{}')); } catch (e) {}
   let section = (() => { const v = store.get('factsph-el-section'); return SECTIONS.some(x => x[0] === v) ? v : 'president'; })();
   const SUBS = {
     president: 'Presidential surveys, pooled and explained',
     senate: 'Senate surveys: who is in the Magic 12',
     trial: 'The Senate impeachment trial of VP Sara Duterte',
+    icc: 'Former President Rodrigo Duterte’s trial at the International Criminal Court',
   };
   const senNew = () => ELS.latest && (Date.now() - ELS.addedOn(ELS.latest)) / DAYMS <= 14 && new Date(ELS.addedOn(ELS.latest)).toISOString().slice(0, 10) > (store.get('factsph-sen-seen') || '');
   function tabs() {
     $('#el-sub').textContent = `${SUBS[section]} · data as of ${fmtD(EL_AS_OF)}`;
     $('#el-sec').innerHTML = SECTIONS.map(([k, l]) => `<button role="tab" aria-selected="${k === section}" class="${k === section ? 'on' : ''}" onclick="FactsElections.section('${k}')">${l}${k === 'senate' && senNew() ? '<span class="dot" aria-label="new"></span>' : ''}</button>`).join('');
-    $('#el-tabs').style.display = section === 'president' ? '' : 'none';
-    $('#el-tabs').innerHTML = TABS.map(([k, l]) => `<button class="el-tab${k === cur ? ' on' : ''}" onclick="FactsElections.go('${k}')">${l}</button>`).join('');
+    $('#el-tabs').classList.toggle('wrap', section !== 'president');
+    $('#el-tabs').innerHTML = section === 'president'
+      ? TABS.map(([k, l]) => `<button class="el-tab${k === cur ? ' on' : ''}" onclick="FactsElections.go('${k}')">${l}</button>`).join('')
+      : SUBTABS[section].map(([k, l]) => `<button class="el-tab${k === sub[section] ? ' on' : ''}" onclick="FactsElections.sub('${k}')">${l}</button>`).join('');
   }
 
   // ── Overview ──
@@ -1149,7 +1336,18 @@ const EL = (() => {
         <div class="el-src">${links(p.src)}</div>
       </div>`;
     }).join('');
-    return `<div class="el-card">
+    if (sub.senate === 'surveys') return `<div class="el-card"><div class="el-lbl">The Senate surveys</div><p class="el-p">Every 2028 Senate survey FactsPH has found, newest first, with what each one disclosed. Grayed-out surveys are listed but not counted in the average.</p></div>${polls}`;
+    if (sub.senate === 'how') return `<div class="el-card">
+        <div class="el-lbl">How the Senate race works</div>
+        <p class="el-p">12 of the 24 Senate seats are up in May 2028. Each voter can pick up to 12 names, and the 12 with the most votes win. Surveys ask the same way, so a name’s percentage is the share of voters who included them in their list.</p>
+      </div>
+      <div class="el-card">
+        <div class="el-lbl">How the average is made</div>
+        <p class="el-p">Each survey counts more when it is newer (its weight halves every 90 days) and when it has a bigger sample. Surveys older than 12 months, opt-in online panels, and surveys that did not publish dates or sample sizes are left out. A name needs to appear in at least two surveys to be averaged.</p>
+        <p class="el-p">The “top-12 chance” comes from 10,000 simulated elections. Each run moves every name up or down by the spread between surveys plus the amount of change you pick (none, about 5 points, or about 10 points).</p>
+      </div>
+      <div class="el-note">No one has filed to run yet; that happens in October 2027. Surveys this early mostly measure name recognition.</div>`;
+    return `<div class="el-card" style="display:none">
         <div class="el-lbl">How the Senate race works</div>
         <p class="el-p">12 of the 24 Senate seats are up in May 2028. Each voter can pick up to 12 names, and the 12 with the most votes win. Surveys ask the same way, so a name’s percentage is the share of voters who included them in their list.</p>
       </div>
@@ -1159,57 +1357,107 @@ const EL = (() => {
         <p class="el-p" style="margin:8px 0 6px">${esc(S.note)} The “top-12 chance” is how often each name finished in the top 12 across 10,000 simulated elections. Tap a name to see which surveys its average comes from.</p>
         ${rows}${more}${singles}
       </div>
-      <div class="el-note">No one has filed to run yet; that happens in October 2027. Surveys this early mostly measure name recognition.</div>
-      <div class="el-card"><div class="el-lbl">The Senate surveys</div></div>${polls}`;
+      <div class="el-note">No one has filed to run yet; that happens in October 2027. Surveys this early mostly measure name recognition. See “The surveys” for every list and “How it works” for the method.</div>`;
   }
 
-  // ── VP Trial ──
-  function trialView() {
-    const T = EL_TRIAL;
+  // ── Trials (VP impeachment, Duterte at the ICC) ──
+  const isVerdictQ = o => !o.convictLbl;
+  function opBar(o) {
+    const u = Math.max(0, Math.round((100 - o.convict - o.acquit) * 10) / 10);
+    const L1 = o.convictLbl || 'Convict', L2 = o.acquitLbl || 'Acquit';
+    const lead = Math.round((o.convict - o.acquit) * 10) / 10;
+    const close = o.moe && Math.abs(lead) <= 2 * o.moe;
+    return `<div class="tr-op">
+      <div class="el-ptop"><span class="el-pname">${esc(o.pollster)}</span><span class="el-pdate">${range(o)}</span></div>
+      <div class="tr-q">${esc(o.q)}</div>
+      <div class="tr-opbar" role="img" aria-label="${esc(L1)} ${o.convict}%, ${esc(L2)} ${o.acquit}%, the rest ${u}%">
+        <div class="cv" style="width:${o.convict}%">${o.convict}%</div><div class="un" style="width:${u}%">${u >= 9 ? u + '%' : ''}</div><div class="aq" style="width:${o.acquit}%">${o.acquit}%</div></div>
+      <div class="tr-legend"><span><i class="cv"></i>${esc(L1)}</span><span><i class="un"></i>Undecided / other</span><span><i class="aq"></i>${esc(L2)}</span></div>
+      <div class="tr-lead">${lead === 0 ? 'Tied' : `${esc(lead > 0 ? L1 : L2)} ahead by ${Math.abs(lead)} points`}${close ? ', too close to call' : ''}</div>
+      <div class="el-meta" style="display:block">${o.moe ? `Margin of error ±${o.moe} points` : 'No margin of error: not a random sample'}${o.n ? ` · ${o.n.toLocaleString()} people asked` : ''}${o.sponsor ? ` · commissioned by ${esc(o.sponsor)}` : ''}</div>
+      ${o.note ? `<details class="tr-more"><summary>Details and breakdown</summary><p>${esc(o.note)}</p></details>` : ''}
+      <div class="el-src">${links(o.src)}</div>
+    </div>`;
+  }
+  function evCard(e) {
+    const col = (cls, title, arr) => arr && arr.length ? `<div class="ev-col ${cls}"><div class="ev-who">${title}</div>${arr.map(x => `<p>${esc(x)}</p>`).join('')}</div>` : '';
+    return `<div class="el-card ev">
+      <div class="el-h">${esc(e.q)}</div>
+      ${col('pr', 'Prosecution says', e.pros)}
+      ${col('df', 'Defense says', e.def)}
+      ${col('rc', 'What witnesses and documents showed', e.record)}
+      <div class="el-src">${links(e.src)}</div>
+    </div>`;
+  }
+  function caseView(kind) {
+    const T = kind === 'icc' ? (typeof EL_ICC !== 'undefined' ? EL_ICC : null) : EL_TRIAL;
     if (!T) return `<div class="el-card"><p class="el-p">Trial information is being updated.</p></div>`;
-    const seats = Array.from({ length: T.seats.total }, (_, i) => `<span class="${i >= T.seats.eligible ? 'off' : i < T.seats.needed ? 'need' : ''}"></span>`).join('');
-    const op = (T.opinion || []).map(o => {
-      const u = Math.max(0, 100 - o.convict - o.acquit);
-      return `<div class="tr-op">
-        <div class="el-ptop"><span class="el-pname">${esc(o.pollster)}</span><span class="el-pdate">${range(o)}</span></div>
-        <div class="el-meta" style="display:block;margin:2px 0 6px">${esc(o.q)}${o.n ? ` · n = ${o.n.toLocaleString()}` : ''}${o.moe ? ` · ±${o.moe} pts` : ''}</div>
-        <div class="tr-opbar" role="img" aria-label="${esc(o.convictLbl || 'Convict')} ${o.convict}%, ${esc(o.acquitLbl || 'Acquit')} ${o.acquit}%, undecided ${u}%">
-          <div class="cv" style="width:${o.convict}%">${o.convict}%</div><div class="un" style="width:${u}%">${u >= 8 ? u + '%' : ''}</div><div class="aq" style="width:${o.acquit}%">${o.acquit}%</div></div>
-        <div class="el-meta"><span>■ ${esc(o.convictLbl || 'Convict')}</span><span>Undecided / other</span><span>${esc(o.acquitLbl || 'Acquit')} ■</span></div>
-        ${o.note ? `<div class="el-meta" style="display:block">${esc(o.note)}</div>` : ''}
-        <div class="el-src">${links(o.src)}</div>
-      </div>`;
-    }).join('<div style="height:1px;background:var(--border);margin:10px 0"></div>');
-    return `<div class="el-card">
-        <div class="el-lbl">Where the trial stands · as of ${fmtD(T.asOf)}</div>
-        <div class="tr-stage">${esc(T.stage)}</div>
-        ${T.details.map(d => `<p class="el-p">${esc(d)}</p>`).join('')}
-        <div class="el-src" style="margin-top:6px">${links(T.stageSrc)}</div>
-      </div>
-      <div class="el-card">
+    const tab = sub[kind];
+    const who = kind === 'icc' ? 'the three ICC judges' : 'the senator-judges';
+    const next = T.timeline.filter(t => t.future).slice(0, 4);
+    if (tab === 'evidence') return `<div class="el-note">What each side has argued in court, and what witnesses and documents showed, as reported by the news outlets linked. These are claims, not findings: ${who} decide what they prove.</div>
+      ${(T.evidence || []).map(evCard).join('')}`;
+    if (tab === 'opinion') {
+      const ops = (T.opinion || []).slice().sort((a, b) => Date.parse(b.end) - Date.parse(a.end));
+      const vq = ops.filter(isVerdictQ), other = ops.filter(o => !isVerdictQ(o));
+      const latest = vq[0];
+      const head = latest ? `<div class="el-card">
+          <div class="el-lbl">Convict or acquit? Latest survey</div>
+          <div class="tr-big">${latest.moe && Math.abs(latest.convict - latest.acquit) <= 2 * latest.moe ? 'Too close to call' : latest.convict > latest.acquit ? 'More say convict' : latest.convict < latest.acquit ? 'More say acquit' : 'Evenly split'}</div>
+          <p class="el-p">${esc(latest.pollster)}, ${range(latest)}: convict ${latest.convict}%, acquit ${latest.acquit}%. ${vq.length > 1 ? `${vq.length} surveys have asked this; all are shown below, newest first.` : ''} “Too close to call” means the gap is smaller than twice the margin of error. Surveys measure opinion, not guilt: the verdict rests on the evidence before ${who}.</p>
+        </div>` : '';
+      return `${head}
+        ${vq.length ? `<div class="el-card"><div class="el-lbl">Should ${kind === 'icc' ? 'he' : 'she'} be convicted or acquitted?</div>${vq.map(opBar).join('<hr class="tr-hr">')}</div>` : ''}
+        ${other.length ? `<div class="el-card"><div class="el-lbl">Other questions about the trial</div>${other.map(opBar).join('<hr class="tr-hr">')}</div>` : ''}`;
+    }
+    if (tab === 'timeline') return `<div class="el-card"><div class="el-lbl">Timeline</div><div class="el-tl">${T.timeline.slice().reverse().map(t =>
+        `<div class="el-tli${t.future ? ' f' : ''}"><small>${fmtD(t.date)}${t.future ? ' · coming up' : ''}</small><span>${esc(t.text)}</span> <a href="${esc(t.src)}" target="_blank" rel="noopener">source ↗</a></div>`).join('')}</div></div>
+      ${T.details && T.details.length ? `<details class="el-card tr-log"><summary>Day-by-day notes (long)</summary>${T.details.map(d => `<p class="el-p">${esc(d)}</p>`).join('')}<div class="el-src">${links(T.stageSrc)}</div></details>` : ''}`;
+    // Where it stands
+    let seats = '';
+    if (T.seats) {
+      const sq = Array.from({ length: T.seats.total }, (_, i) => `<span class="${i >= T.seats.eligible ? 'off' : i < T.seats.needed ? 'need' : ''}"></span>`).join('');
+      seats = `<div class="el-card">
         <div class="el-lbl">Votes needed to convict</div>
         <div class="el-h">${T.seats.needed} of ${T.seats.eligible} senator-judges</div>
-        <div class="tr-seats" role="img" aria-label="${T.seats.needed} of ${T.seats.eligible} votes needed; ${T.seats.total - T.seats.eligible} senators not taking part">${seats}</div>
+        <div class="tr-seats" role="img" aria-label="${T.seats.needed} of ${T.seats.eligible} votes needed; ${T.seats.total - T.seats.eligible} senators not taking part">${sq}</div>
         <div class="tr-key"><span><i style="background:#2f6db5;border-color:#2f6db5"></i>Votes needed (${T.seats.needed})</span><span><i style="background:var(--s3)"></i>Other senator-judges (${T.seats.eligible - T.seats.needed})</span><span><i style="border-style:dashed"></i>Not taking part (${T.seats.total - T.seats.eligible})</span></div>
         <p class="el-p" style="margin-top:8px">${esc(T.seats.note)}</p>
         <div class="el-src">${links(T.seats.src)}</div>
+      </div>`;
+    }
+    const charges = T.charges ? `<div class="el-card">
+        <div class="el-lbl">The charges</div>
+        ${T.charges.map(c => `<div class="tr-charge"><b>${esc(c.title)}</b><p>${esc(c.text)}</p></div>`).join('')}
+        <p class="el-p" style="margin-top:6px">${esc(T.chargesNote || '')}</p>
+        <div class="el-src">${links(T.chargesSrc)}</div>
+      </div>` : '';
+    const nums = T.numbers ? `<div class="el-card">
+        <div class="el-lbl">The drug war in numbers</div>
+        <div class="tr-nums">${T.numbers.map(([n, l]) => `<div><b>${esc(n)}</b><span>${esc(l)}</span></div>`).join('')}</div>
+        <div class="el-src">${links(T.numbersSrc)}</div>
+      </div>` : '';
+    return `<div class="el-card">
+        <div class="el-lbl">As of ${fmtD(T.asOf)}</div>
+        <div class="tr-stage">${esc(T.stage)}</div>
+        ${(T.brief || []).map(d => `<p class="el-p">${esc(d)}</p>`).join('')}
+        ${next.length ? `<div class="tr-next"><div class="ev-who">Coming up</div>${next.map(t => `<div><b>${fmtD(t.date, { month: 'short', day: 'numeric' })}</b> ${esc(t.text)}</div>`).join('')}</div>` : ''}
+        <div class="tr-jump"><button onclick="FactsElections.sub('evidence')">See the evidence</button><button onclick="FactsElections.sub('opinion')">See the surveys</button></div>
       </div>
+      ${seats}${charges}${nums}
       <div class="el-card">
-        <div class="el-lbl">If she is convicted / acquitted</div>
+        <div class="el-lbl">${kind === 'icc' ? 'What happens next' : 'If she is convicted / acquitted'}</div>
         ${T.outcomes.map(d => `<p class="el-p">${esc(d)}</p>`).join('')}
         <div class="el-src">${links(T.outcomesSrc)}</div>
       </div>
-      ${op ? `<div class="el-card"><div class="el-lbl">What the public says</div>${op}</div>` : ''}
-      <div class="el-card"><div class="el-lbl">Timeline</div><div class="el-tl">${T.timeline.map(t =>
-        `<div class="el-tli${t.future ? ' f' : ''}"><small>${fmtD(t.date)}</small><span>${esc(t.text)}</span> <a href="${esc(t.src)}" target="_blank" rel="noopener">source ↗</a></div>`).join('')}</div></div>
-      <div class="el-note">FactsPH does not predict how individual senators will vote. Positions are shown only when a senator has stated them publicly, with a source.</div>`;
+      <div class="el-note">FactsPH does not predict verdicts or how individual ${kind === 'icc' ? 'judges' : 'senators'} will vote. Positions are shown only when stated publicly, with a source.</div>`;
   }
 
   const VIEWS = { overview, chances: chancesView, h2h, polls, trend, pollsters, method };
   function render() {
     if (section === 'senate' && ELS.latest) store.set('factsph-sen-seen', new Date(ELS.addedOn(ELS.latest)).toISOString().slice(0, 10));
     tabs();
-    $('#el-body').innerHTML = section === 'senate' ? senateView() : section === 'trial' ? trialView() : VIEWS[cur]();
+    $('#el-body').innerHTML = section === 'senate' ? senateView() : section === 'trial' ? caseView('trial') : section === 'icc' ? caseView('icc') : VIEWS[cur]();
   }
   // A survey added since this device last opened the 2028 tab (and within 14 days) counts as "new"
   function newSurvey() {
@@ -1229,6 +1477,8 @@ const EL = (() => {
     swing(k) { swing = k; store.set('factsph-swing', String(k)); render(); },
     senSwing(k) { senSwing = k; store.set('factsph-sen-swing', String(k)); render(); },
     section(k) { section = k; store.set('factsph-el-section', k); render(); panel.scrollTop = 0; },
+    sub(k) { sub[section] = k; store.set('factsph-el-sub', JSON.stringify(sub)); render(); panel.scrollTop = 0; },
+    openAt(k, t) { section = k; if (t) sub[k] = t; store.set('factsph-el-section', k); if (typeof showView === 'function') showView('elections'); else this.open(); render(); panel.scrollTop = 0; },
     close() { panel.style.display = 'none'; if (location.hash === '#2028') history.replaceState(null, '', location.pathname); },
     go(k) { cur = k; section = 'president'; store.set('factsph-el-section', 'president'); render(); panel.scrollTop = 0; },
     toggle(k) { hidden.has(k) ? hidden.delete(k) : hidden.add(k); render(); },
