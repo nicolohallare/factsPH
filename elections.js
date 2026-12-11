@@ -10,7 +10,7 @@
    to show "New survey" alerts; if left out, `released` is used.
    ============================================================ */
 
-const EL_AS_OF = '2026-12-10'; // date the data below was last checked
+const EL_AS_OF = '2026-12-11'; // date the data below was last checked
 
 // ── Candidates ────────────────────────────────────────────────
 // status: 'declared' | 'out' (publicly ruled out) | 'undeclared'
@@ -277,8 +277,8 @@ const SEN_PEOPLE = {
 
 // ── Senate impeachment trial of Vice President Sara Duterte ──
 const EL_TRIAL = {
-  asOf: '2026-12-10',
-  stage: 'The defense rested on December 4 after Duterte testified in her own defense. On December 9 the Supreme Court, by majority vote, denied the petitions against the 14-vote rule. Closing arguments are tentatively set for December 16 and the senator-judges’ vote on the one remaining charge, unexplained wealth, for December 17.',
+  asOf: '2026-12-11',
+  stage: 'The defense rested on December 4 after Duterte testified in her own defense. On December 9 the Supreme Court, by majority vote, denied the petitions against the 14-vote rule. Closing arguments are set for December 16 at 3 p.m., and the senator-judges’ vote on the one remaining charge, unexplained wealth, for December 17, now at 1 p.m.',
   details: [
     'Only Article II is left: assets and business interests the prosecution says were not declared in her SALN, at least ₱817.87 million. Prosecutors dropped the other three charges (confidential funds, bribery, threats) on October 13.',
     'The defense started on November 9. Witnesses so far include local assessors, a GenCorp lawyer who said Duterte received ₱2.14 million from a Jollibee branch investment with no written records, and people explaining specific card charges. By November 12 the defense had dropped all 16 of its bank witnesses; the prosecution said it had wanted to question the last of them, a BPI official, about records suggesting dollar accounts.',
@@ -294,6 +294,7 @@ const EL_TRIAL = {
     'At a December 5 news forum, lead prosecutor Rep. Gerville Luistro said the prosecution is seeking 16 conviction votes, which would make the dispute over the vote threshold moot, while saying a conviction with 14 votes on December 17 is the situation as it stands (Inquirer). On December 7, defense spokesperson Michael Poa said the defense expects Duterte to be acquitted: “We are very satisfied with the way her testimony went. We don’t see the need to present any other witness.” He acknowledged that “politics comes into play,” and said Duterte amended her 2025 SALN after getting missing valuations for a commercial building in Davao City, adding, “We weren’t thinking about the pre-trial at the time” (Daily Tribune). Prosecutors Rep. Joel Chua and Luistro questioned why the amendment was not disclosed earlier.',
     'On December 7, the Office of the Solicitor General, representing the Senate impeachment court, filed its comment asking the Supreme Court to dismiss Duterte’s petition and to deny her requests for a status quo ante order, restraining order and injunction (Philstar, Daily Tribune). It argued that the court “neither amended nor violated the Constitution but sought out the proper application of its provision,” that the two-thirds rule counts only senators able to sit as judges, and that Duterte has no established right to a 16-vote threshold. Philstar reported no House filing; House prosecutors urged senator-judges to weigh “only the evidence” presented. No Supreme Court ruling had been reported as of December 9.',
     'On December 9, the Supreme Court en banc, in a special session, denied by majority vote the consolidated petitions of Duterte and of Sens. Robin Padilla and Bong Go against the September 23 ruling, upholding the count of two-thirds of the senator-judges able to take part (Philstar, GMA News, Daily Tribune). Court spokesperson Camille Ting said the full rulings would be released on Friday, December 11; the vote breakdown was not announced. Defense spokesperson Michael Poa said, “We respect the decision of the Supreme Court,” but maintained that the Constitution requires two-thirds of all senators, adding, “We will carefully study the Court’s decision and consider the appropriate legal remedies available to us.” Sen. Bong Go said he respects the ruling and will vote based on what he believes is right; Sen. Robin Padilla said the decision saddens him (GMA News).',
+    'On December 9, court spokesperson Regie Tongol said senator-judges must be physically present to vote: “Long-distance participation or video conference is not allowed by the rules” (Philstar). On December 10 he said the December 17 vote moves to 1 p.m. from 10 a.m. Escudero will first state the court’s findings and its determination of the voting threshold; senator-judges then vote “guilty” or “not guilty” in alphabetical order, with Senate President Sherwin Gatchalian last, and each may take up to 15 minutes to explain. Under the court’s advisory, failing to reach two-thirds means acquittal (GMA News). Each side gets one hour for closing arguments on December 16 (Inquirer). Palace press officer Claire Castro said the administration respects the Supreme Court ruling (GMA News). Defense counsel Michael Poa said Duterte “never considered” resigning before the verdict (GMA News). Lead prosecutor Rep. Gerville Luistro said the baseline is 20 senator-judges, so 14 votes convict, and that the prosecution intends to comment on the defense’s formal offer of evidence on the evening of December 14 or the next morning (Philstar, December 11). As of December 11 we had not found reports that the Supreme Court’s full decision had been released.',
   ],
   // Each card: the question, what each side says (attributed), and what witnesses/documents showed, as reported.
   evidence: [
@@ -341,7 +342,9 @@ const EL_TRIAL = {
     'Duterte testified for nearly 11 hours on December 4, and the defense then rested.',
     'On December 9 the Supreme Court denied Duterte’s petition, and one by Sens. Robin Padilla and Bong Go, to bring back the 16-vote rule, so 14 of 20 votes still convict. The full decision is due December 11; her defense says it will study “the appropriate legal remedies.”',
   ],
-  stageSrc: [['Philstar, Dec 9 (Supreme Court ruling)', 'https://www.philstar.com/headlines/2026/12/09/2575711/sc-rejects-sara-dutertes-petition-questioning-impeachment-vote-threshold'],
+  stageSrc: [['GMA, Dec 10 (Dec 17 vote moved to 1 p.m.)', 'https://www.gmanetwork.com/news/topstories/nation/1012221/senate-adjusts-schedule-for-dec-17-voting-on-sara-duterte-impeachment/story/'],
+             ['Inquirer, Dec 11 (what to expect)', 'https://newsinfo.inquirer.net/2355883/1-week-to-sara-dutertes-judgment-day-what-to-expect'],
+             ['Philstar, Dec 9 (Supreme Court ruling)', 'https://www.philstar.com/headlines/2026/12/09/2575711/sc-rejects-sara-dutertes-petition-questioning-impeachment-vote-threshold'],
              ['GMA, Dec 9 (reactions)', 'https://gmanetwork.com/news/topstories/nation/1012165/sara-duterte-camp-to-explore-legal-options-on-sc-s-conviction-vote-ruling/story'],
              ['Daily Tribune, Dec 9 (Supreme Court ruling)', 'https://tribune.net.ph/2026/12/09/sc-junks-sara-petition-vs-14-vote-threshold'],
              ['Philstar, Dec 9 (OSG comment)', 'https://www.philstar.com/headlines/2026/12/09/2575656/impeach-court-asks-sc-junk-vp-petition-votes'],
@@ -431,6 +434,12 @@ const EL_TRIAL = {
   outcomesSrc: [['Reuters via BusinessDay', 'https://www.businessday.co.za/world/2026-11-09-explainer-where-does-philippine-vp-sara-dutertes-impeachment-trial-stand/'],
                 ['Daily Tribune, Oct 16', 'https://tribune.net.ph/2026/10/16/sara-barred-from-2028-race-if-convicted-prosecutor-insists']],
   opinion: [
+    { pollster: 'Tangere', start: '2026-12-06', end: '2026-12-08', n: 1400, moe: 2.57,
+      q: 'Convict or acquit? (exact wording not published)', convict: 44, acquit: 29,
+      note: 'Undecided 27. Taken after Duterte testified on December 4. Tangere’s July round: convict 32, acquit 30, undecided 38. Non-commissioned; mobile app with stratified random and quota sampling. Same survey: 63% say she presented no evidence for her claims, 62% that she did not refute AMLC, BIR and Customs reports, 61% that she gave no clear answers, 60% that forensic accountant Alexander Cabrera’s findings went unrefuted, 54% that the unexplained-wealth allegations were not adequately explained. Convict: Southern Luzon and Bicol 62, Northern and Central Luzon 61, NCR 56. Mindanao: acquit 53, convict 15. Visayas: convict 30, acquit 21, undecided 49. Duterte supporters: acquit 62, convict 5. Released December 10; House prosecution spokespeople cited it the same day (PNA, Manila Bulletin).',
+      src: [['Manila Times via Newswav, Dec 10', 'https://newswav.com/article/44-favor-sara-duterte-conviction-29-acquittal-survey-A2612_na0NFS'],
+            ['PNA, Dec 10', 'https://www.pna.gov.ph/article/vp-sara-testimony-backfires-as-support-for-conviction-jumps-to-44'],
+            ['Manila Bulletin, Dec 10', 'https://mb.com.ph/2026/12/10/did-vp-saras-sympathy-maneuver-backfire-ranking-solons-react-to-survey-results']] },
     { pollster: 'Momentum Research', start: '2026-11-13', end: '2026-11-17', n: 1216, moe: 2.8,
       q: 'Convict or acquit on the unexplained-wealth charge?', convict: 38, acquit: 36,
       note: 'Released November 28 (Manila Times). The 2-point gap is within the margin of error. Asked which verdict they would accept: either 36%, only an acquittal 25%, only a conviction 23%, undecided or declined 16%. By region: Mindanao 59% acquit; Metro Manila 50% convict; rest of Luzon 46% convict; Visayas 37% convict, 34% acquit. Undecided share for the convict/acquit question not given in the source. Only one source opened.',
@@ -499,25 +508,30 @@ const EL_TRIAL = {
     { date: '2026-12-07', text: 'Defense spokesperson Michael Poa says the defense expects an acquittal and sees no need for more witnesses.', src: 'https://tribune.net.ph/2026/12/07/saras-team-sees-acquittal' },
     { date: '2026-12-07', text: 'The Solicitor General, for the impeachment court, asks the Supreme Court to dismiss Duterte’s petition to restore the 16-vote threshold and to deny her request for a restraining order.', src: 'https://www.philstar.com/headlines/2026/12/08/2575461/senate-impeachment-court-asks-sc-junk-sara-dutertes-16-vote-petition' },
     { date: '2026-12-09', text: 'Supreme Court, by majority vote, denies the petitions of Duterte and of Sens. Padilla and Go against the 14-vote rule; Duterte’s defense says it will study its legal remedies.', src: 'https://www.philstar.com/headlines/2026/12/09/2575711/sc-rejects-sara-dutertes-petition-questioning-impeachment-vote-threshold' },
+    { date: '2026-12-09', text: 'Court spokesperson: senator-judges must be in the chamber to vote; no video conference.', src: 'https://www.philstar.com/headlines/2026/12/10/2575695/impeach-court-sara-vote-senator-judges-physical-presence-required' },
+    { date: '2026-12-10', text: 'Court moves the December 17 vote to 1 p.m. Defense counsel Michael Poa says Duterte “never considered” resigning.', src: 'https://www.gmanetwork.com/news/topstories/nation/1012221/senate-adjusts-schedule-for-dec-17-voting-on-sara-duterte-impeachment/story/' },
+    { date: '2026-12-10', text: 'Tangere survey (December 6–8): 44% say convict, 29% acquit, 27% undecided.', src: 'https://www.pna.gov.ph/article/vp-sara-testimony-backfires-as-support-for-conviction-jumps-to-44' },
     { date: '2026-12-11', text: 'Supreme Court to release its full decisions on the vote-threshold petitions.', src: 'https://www.philstar.com/headlines/2026/12/09/2575711/sc-rejects-sara-dutertes-petition-questioning-impeachment-vote-threshold', future: true },
     { date: '2026-12-14', text: 'Deadline for the defense’s formal offer of evidence; the prosecution comments within five days of receiving it.', src: 'https://www.pna.gov.ph/article/senate-court-sets-tentative-dec-17-vote-on-vp-sara-impeachment', future: true },
     { date: '2026-12-15', text: 'Court expected to rule on the admissibility of the defense’s evidence (Philstar).', src: 'https://www.philstar.com/headlines/2026/12/06/2574948/sara-strengthened-impeach-case-prosecutors-claim', future: true },
-    { date: '2026-12-16', text: 'Closing arguments, 3 p.m. (tentative).', src: 'https://www.pna.gov.ph/article/senate-court-sets-tentative-dec-17-vote-on-vp-sara-impeachment', future: true },
-    { date: '2026-12-17', text: 'Senator-judges vote, 10 a.m. (tentative); 14 of 20 votes needed to convict.', src: 'https://www.gmanetwork.com/news/topstories/nation/1011719/impeachment-court-eyes-verdict-in-sara-duterte-trial-on-dec-17/story/', future: true },
+    { date: '2026-12-16', text: 'Closing arguments, 3 p.m.; one hour per side.', src: 'https://newsinfo.inquirer.net/2355883/1-week-to-sara-dutertes-judgment-day-what-to-expect', future: true },
+    { date: '2026-12-17', text: 'Senator-judges vote, 1 p.m. (moved from 10 a.m.); 14 of 20 votes needed to convict.', src: 'https://www.gmanetwork.com/news/topstories/nation/1012221/senate-adjusts-schedule-for-dec-17-voting-on-sara-duterte-impeachment/story/', future: true },
   ],
 };
 
 // Former President Rodrigo Duterte's crimes-against-humanity trial at the International Criminal Court.
 // Same shape as EL_TRIAL. Keep claims attributed; never present an allegation as a finding.
 const EL_ICC = {
-  asOf: '2026-12-10',
-  stage: 'The trial opened on November 30 in The Hague and Duterte pleaded not guilty. Three prosecution witnesses have finished: journalist Maria Ressa, former UN Special Rapporteur Philip Alston and University of the Philippines professor Sol Iglesias. A fourth, photojournalist Raffy Lerma, finished on December 9 after a brief cross-examination. The next prosecution witness was not ready that day, which Presiding Judge Joanna Korner criticized; the trial resumes December 10 with a new witness, and the court breaks for its year-end recess on December 18.',
+  asOf: '2026-12-11',
+  stage: 'The trial opened on November 30 in The Hague and Duterte pleaded not guilty. Over nine hearing days the prosecution called five witnesses: journalist Maria Ressa, former UN Special Rapporteur Philip Alston, University of the Philippines professor Sol Iglesias, and photojournalists Raffy Lerma and Vincent Go. The court adjourned for the year on December 10, after questioning of Go ended early; hearings resume on January 12, 2027.',
   brief: [
     'He faces three counts of crimes against humanity (murder and attempted murder) over drug-war killings from 2011 to 2019, when he was Davao City mayor and then president.',
     'Prosecutors plan to call about 100 witnesses. The trial is expected to run well into 2027; a verdict is unlikely before 2028.',
     'He has been in ICC detention in The Hague since his arrest in March 2025. On October 8 the judges found him fit to stand trial and denied his request for release.',
   ],
-  stageSrc: [['GMA, Dec 9 (Lerma concludes)', 'https://www.gmanetwork.com/news/topstories/nation/1012170/rodrigo-duterte-icc-trial-december-9-2026-photojournalist-recounts-pictures-of-drug-war-deaths/story/'],
+  stageSrc: [['Philstar, Dec 10 (Go testifies; trial resumes Jan 12)', 'https://www.philstar.com/headlines/2026/12/10/2576049/duterte-icc-trial-breaks-year-hearings-resume-january-12'],
+             ['GMA, Dec 10 (Day 9, Go)', 'https://www.gmanetwork.com/news/topstories/nation/1012281/rodrigo-duterte-icc-trial-december-10-2026-killings-relived-through-photos/story/'],
+             ['GMA, Dec 9 (Lerma concludes)', 'https://www.gmanetwork.com/news/topstories/nation/1012170/rodrigo-duterte-icc-trial-december-9-2026-photojournalist-recounts-pictures-of-drug-war-deaths/story/'],
              ['GMA, Dec 8 (Day 7, Iglesias cross; Lerma)', 'https://www.gmanetwork.com/news/topstories/nation/1012061/rodrigo-duterte-icc-trial-dec-8-2026-third-prosecution-witness-concludes-testimony-fourth-takes-stand/story/'],
              ['Philstar, Dec 8 (Iglesias cross-examination)', 'https://www.philstar.com/headlines/2026/12/08/2575651/icc-witness-defends-duterte-drug-war-study-defense-questions-data'],
              ['GMA, Dec 7 (Day 6, Iglesias)', 'https://www.gmanetwork.com/news/topstories/content/1011964/rodrigo-duterte-icc-trial-dec-7-2026-third-prosecution-witness-testifies-on-pattern-of-violence/story/'],
@@ -590,12 +604,18 @@ const EL_ICC = {
             ['GMA, Dec 7', 'https://www.gmanetwork.com/news/topstories/content/1011964/rodrigo-duterte-icc-trial-dec-7-2026-third-prosecution-witness-testifies-on-pattern-of-violence/story/'],
             ['Inquirer live updates, Dec 7', 'https://www.inquirer.net/498232/live-updates-rodrigo-duterte-on-icc-trial-dec-7-2026/']] },
     { q: 'What did journalists see at the crime scenes?',
-      pros: ['The prosecution called photojournalist Raffy Lerma (“P-1263” in court records), known for the drug-war photo “The Pietà,” and is expected to have him testify about documenting killings, including charged incidents (GMA).'],
-      def: ['In a brief cross-examination on December 9, defense counsel Havneet Sethi asked whether entries in the Inquirer’s “Kill List” (a love triangle, a domestic stabbing, a fatal car crash) were connected to the anti-drug campaign. Lerma said those cases were from provinces he did not cover, that he had no direct role in compiling the list, and suggested asking the reporters who did.'],
+      pros: ['The prosecution called photojournalist Raffy Lerma (“P-1263” in court records), known for the drug-war photo “The Pietà,” and is expected to have him testify about documenting killings, including charged incidents (GMA).',
+             'The prosecution then called freelance photojournalist Vincent Go (“P-0009”), who also documented killings (Philstar).'],
+      def: ['In a brief cross-examination on December 9, defense counsel Havneet Sethi asked whether entries in the Inquirer’s “Kill List” (a love triangle, a domestic stabbing, a fatal car crash) were connected to the anti-drug campaign. Lerma said those cases were from provinces he did not cover, that he had no direct role in compiling the list, and suggested asking the reporters who did.',
+            'On December 10, Sethi cited earlier interviews in which Go said killings under the late Manila Mayor Alfredo Lim had a similar style, and in which he said deaths continued under President Marcos; Go replied that the Marcos-era killings appeared to be gang revenge killings of people who had cooperated with the police (GMA). The defense used about 10 minutes of the hour it had estimated (Philstar).'],
       record: ['Lerma testified on December 8 about covering drug-war crime scenes on the night shift. Of his first, he said, “I heard people in my surroundings, they are cursing at the bodies,” and said “this was not the Filipinos I knew.”',
                'He testified that police reports became harder for journalists to get as criticism grew, and that police asked journalists to sign documents saying they had witnessed anti-drug operations they had not attended.',
-               'On December 9 he described his photos of a body still in handcuffs (“This is the first time I’ve seen someone killed with handcuffs on”), a man whose gun lay at an odd angle with wrist marks suggesting he had been cuffed, and bodies with plastic or tape wrapped around their heads. Asked by victims’ lawyer Joel Butuyan about public perception, he said: “What was right became wrong, and what was wrong became right. That is the legacy of the former president, and I cannot accept that.”'],
-      src: [['GMA, Dec 9', 'https://www.gmanetwork.com/news/topstories/nation/1012170/rodrigo-duterte-icc-trial-december-9-2026-photojournalist-recounts-pictures-of-drug-war-deaths/story/'],
+               'On December 9 he described his photos of a body still in handcuffs (“This is the first time I’ve seen someone killed with handcuffs on”), a man whose gun lay at an odd angle with wrist marks suggesting he had been cuffed, and bodies with plastic or tape wrapped around their heads. Asked by victims’ lawyer Joel Butuyan about public perception, he said: “What was right became wrong, and what was wrong became right. That is the legacy of the former president, and I cannot accept that.”',
+               'Go testified on December 10 that he covered killings from July 2016 to June 2022, up to five times a week, and logged “more than 900 crime scenes.” He said, “we’ve never seen such systematic ways of killings,” and that police operations ending in killings kept happening in dark, isolated places, which he found “quite strange” (Philstar). He showed photos and a video of drug-war victim Benjamin Visda being taken away by police in handcuffs, and told victims’ lawyer Gilbert Andres that the killings were often concentrated on the poor (GMA).'],
+      src: [['GMA, Dec 10 (Go)', 'https://www.gmanetwork.com/news/topstories/nation/1012281/rodrigo-duterte-icc-trial-december-10-2026-killings-relived-through-photos/story/'],
+            ['Philstar, Dec 10 (Go)', 'https://www.philstar.com/headlines/2026/12/10/2576049/duterte-icc-trial-breaks-year-hearings-resume-january-12'],
+            ['Philstar, Dec 11 (Go)', 'https://www.philstar.com/headlines/2026/12/11/2576109/another-fotog-testifies-duterte-icc-trial'],
+            ['GMA, Dec 9', 'https://www.gmanetwork.com/news/topstories/nation/1012170/rodrigo-duterte-icc-trial-december-9-2026-photojournalist-recounts-pictures-of-drug-war-deaths/story/'],
             ['GMA, Dec 8', 'https://www.gmanetwork.com/news/topstories/nation/1012061/rodrigo-duterte-icc-trial-dec-8-2026-third-prosecution-witness-concludes-testimony-fourth-takes-stand/story/']] },
     { q: 'Can the ICC try him after the Philippines left?',
       pros: ['Prosecutors say the court can try crimes committed while the Philippines was still a member.'],
@@ -648,8 +668,8 @@ const EL_ICC = {
     { date: '2026-12-07', text: 'The chamber publishes its November 25 decision rejecting the defense’s bid to disqualify Ressa as an expert witness.', src: 'https://www.gmanetwork.com/news/topstories/nation/1011967/icc-rejected-rodrigo-duterte-camp-s-bid-to-block-ressa-a-week-before-her-testimony/story/' },
     { date: '2026-12-08', text: 'Iglesias finishes; the defense challenges her data, citing duplicates and survivors listed as dead. Fourth prosecution witness, photojournalist Raffy Lerma (“P-1263”), begins testifying about drug-war crime scenes.', src: 'https://www.gmanetwork.com/news/topstories/nation/1012061/rodrigo-duterte-icc-trial-dec-8-2026-third-prosecution-witness-concludes-testimony-fourth-takes-stand/story/' },
     { date: '2026-12-09', text: 'Lerma finishes after a brief defense cross-examination. The next prosecution witness is not ready; Judge Korner calls the lost court time unacceptable.', src: 'https://www.gmanetwork.com/news/topstories/nation/1012170/rodrigo-duterte-icc-trial-december-9-2026-photojournalist-recounts-pictures-of-drug-war-deaths/story/' },
-    { date: '2026-12-10', text: 'Trial resumes with a new prosecution witness.', src: 'https://www.gmanetwork.com/news/topstories/nation/1012170/rodrigo-duterte-icc-trial-december-9-2026-photojournalist-recounts-pictures-of-drug-war-deaths/story/', future: true },
-    { date: '2026-12-18', text: 'Court breaks for its year-end recess; about five witnesses are expected to testify before then.', src: 'https://www.thestar.com.my/aseanplus/aseanplus-news/2026/11/24/around-100-prosecution-witnesses-to-testify-in-ex-philippine-president-rodrigo-duterte-icc-trial', future: true },
+    { date: '2026-12-10', text: 'Fifth prosecution witness, photojournalist Vincent Go (“P-0009”), testifies that he logged more than 900 drug-war crime scenes. Questioning ends early and the court adjourns for the year; Judge Korner asks both sides for accurate time estimates.', src: 'https://www.philstar.com/headlines/2026/12/10/2576049/duterte-icc-trial-breaks-year-hearings-resume-january-12' },
+    { date: '2027-01-12', text: 'Trial resumes after the winter recess.', src: 'https://www.philstar.com/headlines/2026/12/10/2576049/duterte-icc-trial-breaks-year-hearings-resume-january-12', future: true },
   ],
 };
 
