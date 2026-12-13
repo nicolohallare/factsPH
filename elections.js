@@ -10,7 +10,7 @@
    to show "New survey" alerts; if left out, `released` is used.
    ============================================================ */
 
-const EL_AS_OF = '2026-12-12'; // date the data below was last checked
+const EL_AS_OF = '2026-12-13'; // date the data below was last checked
 
 // ── Candidates ────────────────────────────────────────────────
 // status: 'declared' | 'out' (publicly ruled out) | 'undeclared'
@@ -44,6 +44,14 @@ const EL_POLLS = [
     include: false, exclude: 'A youth survey (ages 18–30) in Metro Manila only, not a national sample of voters.',
     flags: ['1,600 sampled; 1,494 completed interviews. Margin of error, sponsor and undecided share not reported in the source we opened.', 'Described as VoxPop Research’s inaugural youth sentiment survey. Only one source opened (Manila Times via Newswav, Dec 9).'],
     src: [['Manila Times via Newswav, Dec 9 2026', 'https://newswav.com/article/sara-leni-tied-as-youth-s-choice-for-president-in-2028-survey-A2612_mlJp4U']] },
+  { pollster: 'Arkipelago Analytics', start: '2026-10-21', end: '2026-10-28', released: '2026-12-03',
+    n: 2637, moe: 2, method: 'Face-to-face', sponsor: null, q: 'Presidential preference with three names: Sara Duterte, Leni Robredo, Raffy Tulfo (question wording not published)',
+    added: '2026-12-13',
+    r: { sara: 54, leni: 30, tulfo: 12 }, other: '', undec: null,
+    include: false, exclude: 'Only three names were asked, and two of them (Robredo and Raffy Tulfo) have ruled out a run; the question wording is not published. Kept out like Arkipelago’s Senate surveys.',
+    flags: ['Margin of error ±2 points at a 96% confidence level nationally, ±5 points at 95% for regions. Weighted by region, sex and class to COMELEC voter-registration data (68,618,667 voters).', 'The three shares add up to 96%; the sources we opened do not say what the other 4% is, and no undecided share is reported. Sponsor not stated.', 'Regions (Duterte–Robredo–Tulfo): Metro Manila 42–32–22; rest of Luzon 36–45–14; Visayas 66–19–11; Mindanao 83–11–5.', 'Vice-presidential question in the same survey: Bong Go 32, Alan Peter Cayetano 20, Bam Aquino 19, Grace Poe 12, Erwin Tulfo 11, Kiko Pangilinan 4, Nic Torre 1 (Panay News).', 'Same survey as Arkipelago’s October Senate survey. Found late: released December 3, added December 13.'],
+    src: [['Manila Bulletin, Dec 3 2026', 'https://mb.com.ph/2026/12/03/sara-duterte-leads-arkipelago-analytics-2028-presidential-survey-with-54-robredo-tops-balance-luzon'],
+          ['Panay News, Dec 12 2026', 'https://www.panaynews.net/sara-duterte-bong-go-lead-2028-presidential-vice-presidential-preference-surveys/']] },
   { pollster: 'Tangere', start: '2026-11-10', end: '2026-11-13', released: '2026-11-18',
     n: 1800, moe: 2.4, method: 'Mobile app', sponsor: null, indep: true, q: 'Three-way match-up: Bam Aquino vs. Bong Go vs. Gibo Teodoro (Sara Duterte and Leni Robredo not in this question)',
     added: '2026-11-19',
@@ -277,7 +285,7 @@ const SEN_PEOPLE = {
 
 // ── Senate impeachment trial of Vice President Sara Duterte ──
 const EL_TRIAL = {
-  asOf: '2026-12-12',
+  asOf: '2026-12-13',
   stage: 'The defense rested on December 4 after Duterte testified in her own defense. On December 9 the Supreme Court, voting 9–5, denied the petitions against the 14-vote rule, calling the count a political question for the Senate; the full decision came out December 11. Closing arguments are set for December 16 at 3 p.m., and the senator-judges’ vote on the one remaining charge, unexplained wealth, for December 17, now at 1 p.m.',
   details: [
     'Only Article II is left: assets and business interests the prosecution says were not declared in her SALN, at least ₱817.87 million. Prosecutors dropped the other three charges (confidential funds, bribery, threats) on October 13.',
@@ -296,6 +304,7 @@ const EL_TRIAL = {
     'On December 9, the Supreme Court en banc, in a special session, denied by majority vote the consolidated petitions of Duterte and of Sens. Robin Padilla and Bong Go against the September 23 ruling, upholding the count of two-thirds of the senator-judges able to take part (Philstar, GMA News, Daily Tribune). Court spokesperson Camille Ting said the full rulings would be released on Friday, December 11; the vote breakdown was not announced. Defense spokesperson Michael Poa said, “We respect the decision of the Supreme Court,” but maintained that the Constitution requires two-thirds of all senators, adding, “We will carefully study the Court’s decision and consider the appropriate legal remedies available to us.” Sen. Bong Go said he respects the ruling and will vote based on what he believes is right; Sen. Robin Padilla said the decision saddens him (GMA News).',
     'On December 9, court spokesperson Regie Tongol said senator-judges must be physically present to vote: “Long-distance participation or video conference is not allowed by the rules” (Philstar). On December 10 he said the December 17 vote moves to 1 p.m. from 10 a.m. Escudero will first state the court’s findings and its determination of the voting threshold; senator-judges then vote “guilty” or “not guilty” in alphabetical order, with Senate President Sherwin Gatchalian last, and each may take up to 15 minutes to explain. Under the court’s advisory, failing to reach two-thirds means acquittal (GMA News). Each side gets one hour for closing arguments on December 16 (Inquirer). Palace press officer Claire Castro said the administration respects the Supreme Court ruling (GMA News). Defense counsel Michael Poa said Duterte “never considered” resigning before the verdict (GMA News). Lead prosecutor Rep. Gerville Luistro said the baseline is 20 senator-judges, so 14 votes convict, and that the prosecution intends to comment on the defense’s formal offer of evidence on the evening of December 14 or the next morning (Philstar, December 11). As of December 11 we had not found reports that the Supreme Court’s full decision had been released.',
     'On December 11 the Supreme Court released its decision, dated December 9: by a 9–5 vote, with Associate Justice Raul Villanueva writing for the majority, it ruled that how the Senate computes the two-thirds conviction threshold is a political question beyond judicial review, and denied the requests for a status quo ante order, restraining order and injunction (Daily Tribune). The dissenters were Senior Associate Justice Marvic Leonen and Justices Ramon Paul Hernando, Henri Jean Paul Inting, Samuel Gaerlan and Antonio Kho Jr.; Leonen wrote, “The principal issue is not a political question. We should exercise our duty of judicial review,” and Kho called the majority vote “a grievous mistake” (GMA News). The Daily Tribune reports that Hernando and Inting said the threshold is 16 of 24. The same day, presiding officer Chiz Escudero said his position that 16 votes are needed “remains unchanged” but that it is his duty to implement the Court’s decisions: “I am not the Court. I am merely the custodian of its proceedings, not the arbiter of its collective will” (GMA News). Prosecutor Rep. Terry Ridon said there is “no more legal impediment” to the December 17 vote, and lead prosecutor Rep. Gerville Luistro urged the public to accept the verdict: “Whether you are for conviction or for acquittal, it is high time we put a closure to all of this” (Philstar, December 11).',
+    'On December 11, presiding officer Chiz Escudero issued a show-cause order giving political analyst Malou Tiquia three calendar days to explain in a verified answer why she should not be cited for indirect contempt over her claim, made in a December 8 radio interview, that senators were being offered up to ₱3 billion each in connection with the trial (Philstar). Tiquia confirmed receiving the order and said on Facebook she would answer it (GMA News). On December 12, Sen. Panfilo Lacson said he had never received such an offer and would file a resolution for a Senate inquiry into the claim, after Senate Minority Leader Alan Peter Cayetano denied it (Philstar). Defense spokesperson Michael Poa said on December 11 that the defense’s formal offer of evidence was under review and would be filed by the Monday, December 14 deadline, with closing-argument preparations running at the same time (GMA News).',
   ],
   // Each card: the question, what each side says (attributed), and what witnesses/documents showed, as reported.
   evidence: [
@@ -343,7 +352,9 @@ const EL_TRIAL = {
     'Duterte testified for nearly 11 hours on December 4, and the defense then rested.',
     'The Supreme Court voted 9–5 to deny Duterte’s petition, and one by Sens. Robin Padilla and Bong Go, to bring back the 16-vote rule, so 14 of 20 votes still convict. The senator-judges vote on December 17.',
   ],
-  stageSrc: [['Daily Tribune, Dec 11 (SC decision released, 9–5)', 'https://tribune.net.ph/2026/12/11/sc-upholds-senate-authority-to-determine-votes-needed-to-convict-sara'],
+  stageSrc: [['Philstar, Dec 12 (Lacson; Tiquia show-cause order)', 'https://www.philstar.com/headlines/2026/12/12/2576389/lacson-seeks-probe-analysts-p3-b-bribery-claim-sara-duterte-impeachment'],
+             ['GMA, Dec 11 (defense finalizing formal offer)', 'https://www.gmanetwork.com/news/topstories/nation/1012369/sara-duterte-defense-team-finalizing-formal-offer-of-evidence/story/'],
+             ['Daily Tribune, Dec 11 (SC decision released, 9–5)', 'https://tribune.net.ph/2026/12/11/sc-upholds-senate-authority-to-determine-votes-needed-to-convict-sara'],
              ['GMA, Dec 11 (five dissenting justices)', 'https://www.gmanetwork.com/news/topstories/nation/1012374/5-sc-justices-object-to-threshold-ruling-not-a-political-question/story/'],
              ['GMA, Dec 11 (Escudero on SC ruling)', 'https://www.gmanetwork.com/news/topstories/nation/1012370/escudero-respects-sc-decision-maintains-16-votes-needed-to-convict-sara-duterte/story/'],
              ['Philstar, Dec 11 (prosecutors on SC ruling)', 'https://www.philstar.com/headlines/2026/12/11/2576102/sc-ruling-vp-trial-paves-way-december-17-verdict'],
@@ -521,6 +532,8 @@ const EL_TRIAL = {
     { date: '2026-12-10', text: 'Court moves the December 17 vote to 1 p.m. Defense counsel Michael Poa says Duterte “never considered” resigning.', src: 'https://www.gmanetwork.com/news/topstories/nation/1012221/senate-adjusts-schedule-for-dec-17-voting-on-sara-duterte-impeachment/story/' },
     { date: '2026-12-10', text: 'Tangere survey (December 6–8): 44% say convict, 29% acquit, 27% undecided.', src: 'https://www.pna.gov.ph/article/vp-sara-testimony-backfires-as-support-for-conviction-jumps-to-44' },
     { date: '2026-12-11', text: 'Supreme Court releases its decision: 9–5, the vote count is a political question for the Senate. Escudero says he still believes 16 votes are needed but will implement the ruling.', src: 'https://tribune.net.ph/2026/12/11/sc-upholds-senate-authority-to-determine-votes-needed-to-convict-sara' },
+    { date: '2026-12-11', text: 'Court orders political analyst Malou Tiquia to explain within three days why she should not be cited for contempt over her claim that senators were offered up to ₱3 billion each.', src: 'https://www.philstar.com/headlines/2026/12/12/2576389/lacson-seeks-probe-analysts-p3-b-bribery-claim-sara-duterte-impeachment' },
+    { date: '2026-12-12', text: 'Sen. Panfilo Lacson says he never received such an offer and will seek a Senate inquiry into Tiquia’s claim.', src: 'https://www.philstar.com/headlines/2026/12/12/2576389/lacson-seeks-probe-analysts-p3-b-bribery-claim-sara-duterte-impeachment' },
     { date: '2026-12-14', text: 'Deadline for the defense’s formal offer of evidence; the prosecution comments within five days of receiving it.', src: 'https://www.pna.gov.ph/article/senate-court-sets-tentative-dec-17-vote-on-vp-sara-impeachment', future: true },
     { date: '2026-12-15', text: 'Court expected to rule on the admissibility of the defense’s evidence (Philstar).', src: 'https://www.philstar.com/headlines/2026/12/06/2574948/sara-strengthened-impeach-case-prosecutors-claim', future: true },
     { date: '2026-12-16', text: 'Closing arguments, 3 p.m.; one hour per side.', src: 'https://newsinfo.inquirer.net/2355883/1-week-to-sara-dutertes-judgment-day-what-to-expect', future: true },
@@ -531,7 +544,7 @@ const EL_TRIAL = {
 // Former President Rodrigo Duterte's crimes-against-humanity trial at the International Criminal Court.
 // Same shape as EL_TRIAL. Keep claims attributed; never present an allegation as a finding.
 const EL_ICC = {
-  asOf: '2026-12-12',
+  asOf: '2026-12-13',
   stage: 'The trial opened on November 30 in The Hague and Duterte pleaded not guilty. Over nine hearing days the prosecution called five witnesses: journalist Maria Ressa, former UN Special Rapporteur Philip Alston, University of the Philippines professor Sol Iglesias, and photojournalists Raffy Lerma and Vincent Go. The court adjourned for the year on December 10, after questioning of Go ended early; hearings resume on January 12, 2027.',
   brief: [
     'He faces three counts of crimes against humanity (murder and attempted murder) over drug-war killings from 2011 to 2019, when he was Davao City mayor and then president.',
