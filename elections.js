@@ -10,7 +10,7 @@
    to show "New survey" alerts; if left out, `released` is used.
    ============================================================ */
 
-const EL_AS_OF = '2026-12-14'; // date the data below was last checked
+const EL_AS_OF = '2026-12-15'; // date the data below was last checked
 
 // ── Candidates ────────────────────────────────────────────────
 // status: 'declared' | 'out' (publicly ruled out) | 'undeclared'
@@ -285,8 +285,8 @@ const SEN_PEOPLE = {
 
 // ── Senate impeachment trial of Vice President Sara Duterte ──
 const EL_TRIAL = {
-  asOf: '2026-12-14',
-  stage: 'The defense rested on December 4 after Duterte testified in her own defense. On December 9 the Supreme Court, voting 9–5, denied the petitions against the 14-vote rule, calling the count a political question for the Senate; the full decision came out December 11. Closing arguments are set for December 16 at 3 p.m., and the senator-judges’ vote on the one remaining charge, unexplained wealth, for December 17 at 1 p.m. The working count is 14 of 20 votes to convict, but presiding officer Chiz Escudero said on December 13 that he is waiting for a Senate report, due before the vote, on how many senators can take part.',
+  asOf: '2026-12-15',
+  stage: 'The defense rested on December 4 after Duterte testified in her own defense, and filed its formal offer of documentary evidence on December 14; the court will act on it after the prosecution comments. On December 9 the Supreme Court, voting 9–5, denied the petitions against the 14-vote rule, calling the count a political question for the Senate; the full decision came out December 11. Closing arguments are set for December 16 at 3 p.m., and the senator-judges’ vote on the one remaining charge, unexplained wealth, for December 17 at 1 p.m. The working count is 14 of 20 votes to convict, but presiding officer Chiz Escudero said on December 13 that he is waiting for a Senate report, due before the vote, on how many senators can take part.',
   details: [
     'Only Article II is left: assets and business interests the prosecution says were not declared in her SALN, at least ₱817.87 million. Prosecutors dropped the other three charges (confidential funds, bribery, threats) on October 13.',
     'The defense started on November 9. Witnesses so far include local assessors, a GenCorp lawyer who said Duterte received ₱2.14 million from a Jollibee branch investment with no written records, and people explaining specific card charges. By November 12 the defense had dropped all 16 of its bank witnesses; the prosecution said it had wanted to question the last of them, a BPI official, about records suggesting dollar accounts.',
@@ -307,18 +307,22 @@ const EL_TRIAL = {
     'On December 11, presiding officer Chiz Escudero issued a show-cause order giving political analyst Malou Tiquia three calendar days to explain in a verified answer why she should not be cited for indirect contempt over her claim, made in a December 8 radio interview, that senators were being offered up to ₱3 billion each in connection with the trial (Philstar). Tiquia confirmed receiving the order and said on Facebook she would answer it (GMA News). On December 12, Sen. Panfilo Lacson said he had never received such an offer and would file a resolution for a Senate inquiry into the claim, after Senate Minority Leader Alan Peter Cayetano denied it (Philstar). Defense spokesperson Michael Poa said on December 11 that the defense’s formal offer of evidence was under review and would be filed by the Monday, December 14 deadline, with closing-argument preparations running at the same time (GMA News).',
     'On December 12, prosecutor Rep. Terry Ridon said the prosecution had “already fulfilled its mandate” and leaves the decision to the senator-judges: “We have high confidence in the evidence that we have presented” (GMA News). Senate Secretary and clerk of court Renato Bantug said the December 17 vote starts at 1 p.m. and could run five to six hours, ending between 6 and 7 p.m.; senator-judges vote alphabetically, starting with Sen. Bam Aquino, with Senate President Sherwin Gatchalian last, and the result is announced after his vote. As of December 12 the defense had not yet filed its formal offer of evidence; if the prosecution comments on Monday, the court may rule on admissibility on Tuesday (Inquirer, December 13).',
     'On December 13, presiding officer Chiz Escudero said he is waiting for a Senate report on the “multiplicand,” the number of senators who can vote, which is multiplied by two-thirds to set the conviction threshold; Sen. Erwin Tulfo had written asking for the number after the Supreme Court ruling, and Escudero referred the letter to the Senate (Manila Bulletin). Four senators have been absent from the trial: Ronald “Bato” dela Rosa, Loren Legarda, Jinggoy Estrada and Rodante Marcoleta. In a podcast interview Escudero said dela Rosa could vote if he appears and first takes his oath as a judge (“if Senator Bato shows up, he simply needs to take an oath before he can participate”), that Legarda has already taken her oath and may participate, and that Estrada and Marcoleta, who are detained, can take part only after the court rules on their cases. He said he still believes 16 votes are required but that the Senate’s collective decision, based on the report, will prevail; the working figure of 20 senators means 14 votes convict, while full attendance of 24 would mean 16 (Daily Tribune, December 13–14).',
+    'On December 14 the defense filed its formal offer of evidence, received at 4:31 p.m. on the deadline day (GMA News). The exhibits include Duterte’s SALNs from June 2022 through 2025, a USB of documents she identified when she testified on December 4, summaries of her and her husband Manases Carpio’s income, bank letters and certifications from Philippine Savings Bank and BPI on dollar accounts, tax declarations, real-property documents, and records of companies including GenCorp Industries, Timesquare Bee Foods, Great Jolly Times Food, Metro City Chow Foods and Cale88 (Inquirer, GMA News, Daily Tribune). In the 24-page offer, the defense says the documents “directly controvert” Article II; that she declared her assets “faithfully, fully, accurately, and in good faith”; that forensic accountant Alexander Cabrera’s report is erroneous and “malicious”; that the income attributed to her in the Articles of Impeachment is “grossly inaccurate”; that bank accounts attributed to her are false; and, according to the Daily Tribune, that the Anti-Money Laundering Council findings rested on unverified media reports and accounts of House proceedings. It says she has waived bank secrecy on dollar accounts in her name. The defense did not release copies to the media (Manila Bulletin). Court spokesperson Regie Tongol said the court will wait for the prosecution’s comment or opposition before acting on the offer (GMA News); the prosecution had said it would file by December 15 (Inquirer). Separately, in a podcast released December 13, presiding officer Chiz Escudero said that if Duterte is convicted the Senate has discretion to impose removal alone or removal with perpetual disqualification; unless a senator-judge moves to vote on them separately, the court would follow the 2012 Corona precedent and impose both together (Philstar, December 14).',
   ],
   // Each card: the question, what each side says (attributed), and what witnesses/documents showed, as reported.
   evidence: [
     { q: 'Did her wealth grow beyond what she declared?',
       pros: ['The House prosecutors say Duterte and her husband have at least ₱817.87 million in assets and income they cannot explain from her declared earnings.'],
       def: ['Duterte testified on December 4 that there are questions about her SALN that only she and her husband can answer, and that she had always said she would answer “in the proper forum.”',
-            'Lead prosecutor Gerville Luistro says she described some properties as gifts from her parents; Luistro says the same properties appear in her SALNs as purchases with acquisition costs.'],
+            'Lead prosecutor Gerville Luistro says she described some properties as gifts from her parents; Luistro says the same properties appear in her SALNs as purchases with acquisition costs.',
+            'In its December 14 formal offer, the defense says she declared her assets “faithfully, fully, accurately, and in good faith,” that forensic accountant Alexander Cabrera’s report is erroneous and “malicious,” and that the income attributed to her is “grossly inaccurate.” The Daily Tribune reports it also says the AMLC findings rested on unverified media reports.'],
       record: ['Presiding officer Chiz Escudero noted the couple’s joint SALN net worth for 2022–2025 was ₱336 million, while Anti-Money Laundering Council (AMLC) records show ₱424 million in bank transactions for the same years. For 2007–2025: ₱840 million declared against ₱4.4 billion in transactions.',
                'Duterte filed an amended SALN on June 26, a day after the pre-trial conference. Prosecutors call the timing “suspicious.”'],
       src: [['GMA, Nov 25', 'https://www.gmanetwork.com/news/topstories/nation/1010773/house-leaders-vp-sara-s-survey-scores-not-a-pass-for-unexplained-wealth/story/'],
             ['GMA, Dec 4', 'https://www.gmanetwork.com/news/topstories/nation/1011657/sara-duterte-on-why-she-testified-in-trial-there-are-questions-only-i-can-answer/story/'],
             ['Philstar, Dec 6', 'https://www.philstar.com/headlines/2026/12/06/2574948/sara-strengthened-impeach-case-prosecutors-claim'],
+            ['GMA, Dec 14 (formal offer)', 'https://www.gmanetwork.com/news/topstories/nation/1012619/sara-duterte-submits-salns-bank-records-to-counter-impeachment-allegations/story/'],
+            ['Daily Tribune, Dec 15 (formal offer)', 'https://tribune.net.ph/2026/12/14/sara-defense-disputes-amlc-forensic-findings'],
             ['Reuters via BusinessDay, Nov 9', 'https://www.businessday.co.za/world/2026-11-09-explainer-where-does-philippine-vp-sara-dutertes-impeachment-trial-stand/']] },
     { q: 'Cale88 Foods, her husband’s banana-chip company',
       pros: ['Cale88 reported about ₱208 million in sales for 2022–2025, but AMLC records show about ₱776 million in money sent to it from abroad. Prosecutors say the gap points to possible tax fraud.'],
@@ -339,9 +343,12 @@ const EL_TRIAL = {
             ['Philstar, Dec 6', 'https://www.philstar.com/headlines/2026/12/06/2574948/sara-strengthened-impeach-case-prosecutors-claim']] },
     { q: 'Bank records',
       pros: ['Prosecutors said they wanted to question a BPI official about records suggesting dollar accounts.'],
-      def: ['The defense dropped all 16 of the bank officials it had listed as witnesses.'],
+      def: ['The defense dropped all 16 of the bank officials it had listed as witnesses.',
+            'In its December 14 formal offer, the defense submitted certifications from Philippine Savings Bank and BPI on her dollar accounts, says bank accounts attributed to her are false, and says she has waived bank secrecy on dollar accounts in her name.'],
       record: ['No bank official testified for the defense.'],
-      src: [['Philstar, Nov 13', 'https://philstar.com/headlines/2026/11/13/2569871/sara-dutertes-defense-drops-all-16-bank-witnesses-trial']] },
+      src: [['Philstar, Nov 13', 'https://philstar.com/headlines/2026/11/13/2569871/sara-dutertes-defense-drops-all-16-bank-witnesses-trial'],
+            ['GMA, Dec 14 (formal offer)', 'https://www.gmanetwork.com/news/topstories/nation/1012619/sara-duterte-submits-salns-bank-records-to-counter-impeachment-allegations/story/'],
+            ['Daily Tribune, Dec 15 (formal offer)', 'https://tribune.net.ph/2026/12/14/sara-defense-disputes-amlc-forensic-findings']] },
     { q: 'Money from businessman Sammy Uy',
       pros: ['The prosecution asked her about money from Samuel “Sammy” Uy.'],
       def: ['Duterte testified she has known Uy since childhood but denied receiving any manager’s check or money from him.'],
@@ -351,10 +358,15 @@ const EL_TRIAL = {
   // Short version for the top of the screen; `details` below is the full day-by-day log.
   brief: [
     'One charge is left: unexplained wealth. Prosecutors dropped the other three on October 13.',
-    'Duterte testified for nearly 11 hours on December 4, and the defense then rested.',
+    'Duterte testified for nearly 11 hours on December 4, and the defense then rested. On December 14 it filed the documents it wants the court to admit, including her SALNs and bank certifications.',
     'The Supreme Court voted 9–5 to deny Duterte’s petition, and one by Sens. Robin Padilla and Bong Go, to bring back the 16-vote rule. The working count is 14 of 20 votes to convict; the Senate is to report before the December 17 vote on how many senators can take part.',
   ],
-  stageSrc: [['Daily Tribune, Dec 14 (Escudero: Bato may vote if he takes oath)', 'https://tribune.net.ph/2026/12/13/chiz-says-bato-may-yet-vote'],
+  stageSrc: [['GMA, Dec 14 (formal offer filed; court awaits prosecution comment)', 'https://www.gmanetwork.com/news/topstories/nation/1012619/sara-duterte-submits-salns-bank-records-to-counter-impeachment-allegations/story/'],
+             ['Inquirer, Dec 14 (formal offer; closing-argument format)', 'https://newsinfo.inquirer.net/2357510/duterte-camp-files-formal-offer-of-evidence-before-deadline-ends'],
+             ['Daily Tribune, Dec 15 (defense disputes AMLC, forensic findings)', 'https://tribune.net.ph/2026/12/14/sara-defense-disputes-amlc-forensic-findings'],
+             ['Manila Bulletin, Dec 14 (formal offer filed)', 'https://mb.com.ph/2026/12/14/vp-duterte-defense-submits-formal-offer-of-evidence-to-impeachment-court'],
+             ['Philstar, Dec 14 (Escudero on separate disqualification vote)', 'https://www.philstar.com/headlines/2026/12/14/2576791/senate-court-may-vote-separately-saras-perpetual-disqualification-says-chiz'],
+             ['Daily Tribune, Dec 14 (Escudero: Bato may vote if he takes oath)', 'https://tribune.net.ph/2026/12/13/chiz-says-bato-may-yet-vote'],
              ['Manila Bulletin, Dec 13 (court awaits report on who can vote)', 'https://mb.com.ph/2026/12/13/escudero-senate-court-waiting-for-report-on-who-can-vote-on-vp-saras-impeachment'],
              ['Inquirer, Dec 13 (vote-day procedure)', 'https://newsinfo.inquirer.net/2356710/judgment-day-vp-dutertes-fate-may-be-known-by-thursday-night'],
              ['GMA, Dec 12 (Ridon: prosecution leaves fate to senator-judges)', 'https://www.gmanetwork.com/news/topstories/nation/1012413/prosecution-leaves-sara-duterte-s-fate-to-senator-judges-as-verdict-nears/story/'],
@@ -450,11 +462,12 @@ const EL_TRIAL = {
           ['Philstar, Dec 9', 'https://www.philstar.com/headlines/2026/12/09/2575711/sc-rejects-sara-dutertes-petition-questioning-impeachment-vote-threshold']],
   },
   outcomes: [
-    'Convicted (14 or more votes): she is removed as Vice President and barred from public office, so she cannot run in 2028. President Marcos would nominate a new VP from the Senate or House, who needs a majority vote in each chamber.',
+    'Convicted (14 or more votes): she is removed as Vice President and barred from public office, so she cannot run in 2028. Presiding officer Chiz Escudero said on December 13 that the Senate could vote separately on the ban from office, but that unless a senator-judge moves to do so it would impose removal and disqualification together, as in the 2012 Corona trial. President Marcos would nominate a new VP from the Senate or House, who needs a majority vote in each chamber.',
     'Acquitted (13 or fewer): she stays in office and can run in 2028. She leads every presidential survey FactsPH tracks.',
   ],
   outcomesSrc: [['Reuters via BusinessDay', 'https://www.businessday.co.za/world/2026-11-09-explainer-where-does-philippine-vp-sara-dutertes-impeachment-trial-stand/'],
-                ['Daily Tribune, Oct 16', 'https://tribune.net.ph/2026/10/16/sara-barred-from-2028-race-if-convicted-prosecutor-insists']],
+                ['Daily Tribune, Oct 16', 'https://tribune.net.ph/2026/10/16/sara-barred-from-2028-race-if-convicted-prosecutor-insists'],
+                ['Philstar, Dec 14', 'https://www.philstar.com/headlines/2026/12/14/2576791/senate-court-may-vote-separately-saras-perpetual-disqualification-says-chiz']],
   opinion: [
     { pollster: 'Tangere', start: '2026-12-06', end: '2026-12-08', n: 1400, moe: 2.57,
       q: 'Convict or acquit? (exact wording not published)', convict: 44, acquit: 29,
@@ -542,8 +555,9 @@ const EL_TRIAL = {
     { date: '2026-12-12', text: 'Sen. Panfilo Lacson says he never received such an offer and will seek a Senate inquiry into Tiquia’s claim.', src: 'https://www.philstar.com/headlines/2026/12/12/2576389/lacson-seeks-probe-analysts-p3-b-bribery-claim-sara-duterte-impeachment' },
     { date: '2026-12-12', text: 'Prosecutor Rep. Terry Ridon says the prosecution has “high confidence” in its evidence and leaves the verdict to the senator-judges.', src: 'https://www.gmanetwork.com/news/topstories/nation/1012413/prosecution-leaves-sara-duterte-s-fate-to-senator-judges-as-verdict-nears/story/' },
     { date: '2026-12-13', text: 'Escudero says he awaits a Senate report on how many senators can vote, which sets the two-thirds threshold; he says Sen. Bato dela Rosa could vote if he appears and takes his oath.', src: 'https://mb.com.ph/2026/12/13/escudero-senate-court-waiting-for-report-on-who-can-vote-on-vp-saras-impeachment' },
-    { date: '2026-12-14', text: 'Deadline for the defense’s formal offer of evidence; the prosecution comments within five days of receiving it.', src: 'https://www.pna.gov.ph/article/senate-court-sets-tentative-dec-17-vote-on-vp-sara-impeachment', future: true },
-    { date: '2026-12-15', text: 'Court may rule on the admissibility of the defense’s evidence if the prosecution comments on December 14.', src: 'https://newsinfo.inquirer.net/2356710/judgment-day-vp-dutertes-fate-may-be-known-by-thursday-night', future: true },
+    { date: '2026-12-13', text: 'Escudero says the Senate may vote separately on barring Duterte from office if she is convicted; otherwise removal and disqualification would be imposed together, as in the Corona trial.', src: 'https://www.philstar.com/headlines/2026/12/14/2576791/senate-court-may-vote-separately-saras-perpetual-disqualification-says-chiz' },
+    { date: '2026-12-14', text: 'Defense files its formal offer of evidence, including her SALNs, income summaries and bank certifications, calling the prosecution’s forensic report “malicious”; the court waits for the prosecution’s comment.', src: 'https://www.gmanetwork.com/news/topstories/nation/1012619/sara-duterte-submits-salns-bank-records-to-counter-impeachment-allegations/story/' },
+    { date: '2026-12-15', text: 'Prosecution’s comment on the defense’s formal offer expected; the court may then rule on admitting the defense’s evidence.', src: 'https://newsinfo.inquirer.net/2356710/judgment-day-vp-dutertes-fate-may-be-known-by-thursday-night', future: true },
     { date: '2026-12-16', text: 'Closing arguments, 3 p.m.; one hour per side.', src: 'https://newsinfo.inquirer.net/2355883/1-week-to-sara-dutertes-judgment-day-what-to-expect', future: true },
     { date: '2026-12-17', text: 'Senator-judges vote, 1 p.m.; the clerk of court expects it to end between 6 and 7 p.m. Working threshold 14 of 20, pending a Senate report on how many senators can take part.', src: 'https://www.gmanetwork.com/news/topstories/nation/1012221/senate-adjusts-schedule-for-dec-17-voting-on-sara-duterte-impeachment/story/', future: true },
   ],
@@ -552,7 +566,7 @@ const EL_TRIAL = {
 // Former President Rodrigo Duterte's crimes-against-humanity trial at the International Criminal Court.
 // Same shape as EL_TRIAL. Keep claims attributed; never present an allegation as a finding.
 const EL_ICC = {
-  asOf: '2026-12-14',
+  asOf: '2026-12-15',
   stage: 'The trial opened on November 30 in The Hague and Duterte pleaded not guilty. Over nine hearing days the prosecution called five witnesses: journalist Maria Ressa, former UN Special Rapporteur Philip Alston, University of the Philippines professor Sol Iglesias, and photojournalists Raffy Lerma and Vincent Go. The court adjourned for the year on December 10, after questioning of Go ended early; hearings resume on January 12, 2027.',
   brief: [
     'He faces three counts of crimes against humanity (murder and attempted murder) over drug-war killings from 2011 to 2019, when he was Davao City mayor and then president.',
