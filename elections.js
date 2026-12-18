@@ -10,14 +10,16 @@
    to show "New survey" alerts; if left out, `released` is used.
    ============================================================ */
 
-const EL_AS_OF = '2026-12-17'; // date the data below was last checked
+const EL_AS_OF = '2026-12-18'; // date the data below was last checked
 
 // ── Candidates ────────────────────────────────────────────────
-// status: 'declared' | 'out' (publicly ruled out) | 'undeclared'
+// status: 'declared' | 'out' (publicly ruled out) | 'barred' (disqualified from office) | 'undeclared'
 const EL_CANDS = {
-  sara:  { name: 'Sara Duterte',    color: '#c26a1f', status: 'declared',
-           note: 'Announced Feb 18, 2026. Facing a Senate impeachment trial; under the Constitution a conviction carries disqualification from public office.',
-           src: [['Arab News, Feb 18 2026', 'https://www.arabnews.com/node/2633452/world'],
+  sara:  { name: 'Sara Duterte',    color: '#c26a1f', status: 'barred',
+           note: 'Announced Feb 18, 2026. Convicted by the Senate impeachment court on Dec 17, 2026 (15 guilty, 4 not guilty, 1 abstention); the judgment removes her as Vice President and disqualifies her from any government office, so she cannot run in 2028. Every survey here was taken before the verdict. Her defense says its only remedy would be the Supreme Court, on the vote threshold.',
+           src: [['GMA, Dec 17 2026 (verdict)', 'https://www.gmanetwork.com/news/topstories/nation/1013007/marcos-bares-quality-he-s-looking-for-in-next-vp-after-sara-duterte-convicted/story/'],
+                 ['Manila Bulletin, Dec 17 2026 (defense)', 'https://mb.com.ph/2026/12/17/dutertes-defense-team-we-were-just-as-surprised-as-you'],
+                 ['Arab News, Feb 18 2026', 'https://www.arabnews.com/node/2633452/world'],
                  ['Inquirer, trial highlights', 'https://newsinfo.inquirer.net/2312504/icymi-sara-duterte-impeachment-trial-week-12-highlights']] },
   leni:  { name: 'Leni Robredo',    color: '#5b5fc7', status: 'out',
            note: 'Ruled out a national run on Apr 21, 2026; plans a second term as Naga mayor. Repeated on Nov 9, 2026 that her door to a 2028 run "is already closed."',
@@ -253,6 +255,7 @@ const EL_TIMELINE = [
   { date: '2026-10-13', text: 'Impeachment court lets prosecutors drop three of four charges against Sara Duterte; only the unexplained-wealth charge remains.', src: 'https://www.philstar.com/headlines/2026/10/13/2562940/impeach-court-grants-prosecution-bid-drop-3-4-charges-vs-vp-sara' },
   { date: '2026-11-09', text: 'Sara Duterte’s defense begins presenting its case in the impeachment trial.', src: 'https://www.manilatimes.net/2026/11/09/news/vp-saras-impeachment-trial-resumes/2464835' },
   { date: '2026-11-09', text: 'Leni Robredo again rules out a 2028 run, saying at a Naga City briefing that the door "is already closed."', src: 'https://tribune.net.ph/2026/11/09/robredo-says-its-final-im-not-running-for-any-natl-post' },
+  { date: '2026-12-17', text: 'The Senate impeachment court convicts Sara Duterte, 15–4 with one abstention, removing her as Vice President and barring her from public office. She cannot run in 2028 unless the judgment is overturned.', src: 'https://www.gmanetwork.com/news/topstories/nation/1013007/marcos-bares-quality-he-s-looking-for-in-next-vp-after-sara-duterte-convicted/story/' },
   { date: '2026-11-04', text: 'OCTA: Sara Duterte’s one-on-one lead over Leni Robredo narrows to 7 points (40–33), from 11 in March.', src: 'https://www.manilatimes.net/2026/11/04/news/dutertes-lead-over-robredo-narrows-to-7-points-in-octa-survey/2461287' },
   { date: '2027-10-01', text: 'Filing of certificates of candidacy (Oct 1–8, 2027). The field becomes official.', src: 'https://en.wikipedia.org/wiki/2028_Philippine_presidential_election', future: true },
   { date: '2028-05-08', text: 'Election day.', src: 'https://en.wikipedia.org/wiki/2028_Philippine_presidential_election', future: true },
@@ -292,8 +295,8 @@ const SEN_PEOPLE = {
 
 // ── Senate impeachment trial of Vice President Sara Duterte ──
 const EL_TRIAL = {
-  asOf: '2026-12-17',
-  stage: 'The trial is finished and the verdict is due. Both sides gave closing arguments on December 16, and presiding officer Chiz Escudero declared the case submitted for a vote. The senator-judges vote on the one remaining charge, unexplained wealth, on December 17 at 1 p.m. This page was last checked that morning, before the vote.',
+  asOf: '2026-12-18',
+  stage: 'Sara Duterte was convicted on December 17. Fifteen of the 20 senator-judges able to vote found her guilty of the unexplained-wealth charge, one more than the 14 needed; four voted not guilty and one abstained. The judgment removes her as Vice President and disqualifies her from holding any government office.',
   details: [
     'Only Article II is left: assets and business interests the prosecution says were not declared in her SALN, at least ₱817.87 million. Prosecutors dropped the other three charges (confidential funds, bribery, threats) on October 13.',
     'The defense started on November 9. Witnesses so far include local assessors, a GenCorp lawyer who said Duterte received ₱2.14 million from a Jollibee branch investment with no written records, and people explaining specific card charges. By November 12 the defense had dropped all 16 of its bank witnesses; the prosecution said it had wanted to question the last of them, a BPI official, about records suggesting dollar accounts.',
@@ -318,6 +321,7 @@ const EL_TRIAL = {
     'On December 14, Duterte and Sens. Robin Padilla and Bong Go filed a 50-page motion asking the Supreme Court to reconsider its December 9 ruling, declare that at least 16 of 24 senators must concur to convict, and issue a restraining or status quo ante order (Philstar, Inquirer). They argue the two-thirds base is part of the constitutional limit and not for the Senate to redefine. Retired Justice Antonio Carpio said a new ruling would be unlikely and would be “moot and academic already by the 17th” (Inquirer). The Court is on its Christmas break until January, and it was not known whether a special session would be called (Manila Bulletin). The same day, political analyst Malou Tiquia answered the court’s show-cause order over her claim that senators were offered ₱3 billion each (Inquirer, DZRH). The NBI subpoenaed her to substantiate the claim; its director, Melvin Matibag, said she is not a suspect (Inquirer), and Philstar reports she is due to appear on December 21. Gatchalian said Sen. Jinggoy Estrada cannot vote even if granted bail, because he is under preventive suspension (Inquirer).',
     'In a 25-page comment filed late on December 14 and released on December 15, the prosecution did not principally object to admitting the defense’s documents but said “the existence of a sworn SALN does not establish its accuracy or completeness” and that they must be checked against bank, tax, insurance and investment records. It called the income summaries self-serving, and said the PSBank and BPI papers confirm dollar accounts of Duterte and her husband but do not show the money was declared or where it came from (GMA News, Inquirer). On December 15 at 4:45 p.m. the court admitted all documentary and object exhibits the defense offered and deemed the defense to have rested. Spokesperson Regie Tongol said admission does not mean the contents are accepted as true: “Determining credibility and probative weight belongs exclusively to the senator-judges.” PSBank certifications without a bank-secrecy waiver count only for what their text says, and Quezon City prosecutor and travel records only show that proceedings or transactions took place. A second order sets which exhibits are public, redacted, supervised or sealed (GMA News). Also on December 15, NBI director Melvin Matibag said the bureau would arrest Sen. Ronald “Bato” dela Rosa if he appears at the Senate on December 17. Sen. Loren Legarda, who also faces an arrest warrant in a separate plunder case, called the charges “lawfare” (Philstar) and said “no senator should be punished for their vote”; DZRH’s report does not say whether she will attend. Private prosecutor Amando Virgil Ligutan questioned whether it is fair for senators who missed the trial to vote, saying he was not speaking for the panel (Inquirer). The PNP put the whole country on full alert from December 15 to 18, saying there is no specific threat (Philstar). For closing arguments on December 16, each side gets one hour and up to two speakers; the prosecution opens and closes (GMA News).',
     'On December 16, both sides gave closing arguments. For the prosecution, Rep. Gerville Luistro said ten defense explanations were “ampaw,” puffed rice that is mostly air, and set the couple’s combined after-tax income of ₱85.34 million for 2007–2025, from BIR records, against the ₱817.87 million she said is unexplained for 2022–2025; Philstar notes the two figures cover different periods. She said Duterte’s 32 million votes are “not a license to betray the people’s trust.” Rep. Chel Diokno said Duterte did not dispute the records used by forensic accountant Alexander Cabrera and admitted preparing her own SALN (Philstar). For the defense, lead counsel Sheila Sison said the estimate was “built on layers and layers of assumptions,” that Cabrera relied only on documents from the prosecution, that errors in the SALNs were honest mistakes later corrected, and that “evidence is weighed, not counted” (Daily Tribune, Philstar). She told the court, “The only duty therefore of this court, with all due respect, is to acquit” (GMA News). Escudero then declared the case submitted for a vote. He said he will explain the vote threshold before the roll call, based on a report from Senate President Sherwin Gatchalian on the senators’ status (Philstar). Spokesperson Reginald Tongol said removal and disqualification may be voted on separately (Inquirer). The court heard 27 prosecution and 12 defense witnesses and admitted 3,466 exhibits (Inquirer, Philstar). Sen. Loren Legarda’s lawyer, Antonio La Viña, said she will not attend because she would be arrested on her return (Philstar).',
+    'On December 17 the senator-judges voted from 1 p.m., taking almost four hours. Escudero announced that 20 senators were able to take part, so 14 votes would convict. Fifteen voted guilty: Bam Aquino, Pia Cayetano, JV Ejercito, Chiz Escudero, Risa Hontiveros, Panfilo Lacson, Lito Lapid, Kiko Pangilinan, Tito Sotto, Erwin Tulfo, Raffy Tulfo, Joel Villanueva, Mark Villar, Juan Miguel Zubiri and, last, Senate President Sherwin Gatchalian. Four voted not guilty: Bong Go, Imee Marcos, Robin Padilla and Camille Villar. Sen. Alan Peter Cayetano said his vote was “for a mistrial”; it was recorded as an abstention. Bato dela Rosa, Jinggoy Estrada, Rodante Marcoleta and Loren Legarda did not take part (GMA News, Manila Bulletin, Philstar). Clerk of court Renato Bantug read the penalty: “removal from office and disqualification to hold any office under the Republic of the Philippines”; no separate vote on disqualification was reported. Escudero ordered copies of the judgment sent to Duterte, the House, the Office of the President, the Civil Service Commission and the Commission on Elections, and the court adjourned sine die (Manila Bulletin). It is the first time a Senate impeachment court has convicted an elected official (GMA News). Duterte did not attend. Defense spokesperson Michael Poa said the defense respects the decision, disagrees with it, and had not yet discussed next steps with her; he said the only remedy would be to go to the Supreme Court on the vote threshold, not the merits (Manila Bulletin, Inquirer, ABC News). The motion asking the Supreme Court to reconsider its 14-vote ruling, filed December 14, was still pending in the reports we opened. President Marcos said in a video statement that the Constitution prevailed and that he will nominate a new Vice President from among members of Congress “in the coming days”; the nominee needs a majority vote in each chamber (GMA News).',
   ],
   // Each card: the question, what each side says (attributed), and what witnesses/documents showed, as reported.
   evidence: [
@@ -329,7 +333,8 @@ const EL_TRIAL = {
             'Lead prosecutor Gerville Luistro says she described some properties as gifts from her parents; Luistro says the same properties appear in her SALNs as purchases with acquisition costs.',
             'In its December 14 formal offer, the defense says she declared her assets “faithfully, fully, accurately, and in good faith,” that forensic accountant Alexander Cabrera’s report is erroneous and “malicious,” and that the income attributed to her is “grossly inaccurate.” The Daily Tribune reports it also says the AMLC findings rested on unverified media reports.',
             'In closing, lead counsel Sheila Sison said the ₱817.87 million estimate was “built on layers and layers of assumptions” and that Cabrera relied only on documents from the prosecution. The defense says her cash was declared under “others” in her SALNs and that errors were honest mistakes later corrected.'],
-      record: ['Presiding officer Chiz Escudero noted the couple’s joint SALN net worth for 2022–2025 was ₱336 million, while Anti-Money Laundering Council (AMLC) records show ₱424 million in bank transactions for the same years. For 2007–2025: ₱840 million declared against ₱4.4 billion in transactions.',
+      record: ['On December 17 the court found her guilty on this charge, 15 votes to 4 with one abstention.',
+               'Presiding officer Chiz Escudero noted the couple’s joint SALN net worth for 2022–2025 was ₱336 million, while Anti-Money Laundering Council (AMLC) records show ₱424 million in bank transactions for the same years. For 2007–2025: ₱840 million declared against ₱4.4 billion in transactions.',
                'Duterte filed an amended SALN on June 26, a day after the pre-trial conference. Prosecutors call the timing “suspicious.”',
                'On December 15 the court admitted all the documents the defense offered. It said this does not mean their contents are accepted as true; how much they weigh is for the senator-judges.'],
       src: [['Philstar, Dec 16 (prosecution’s closing)', 'https://www.philstar.com/headlines/2026/12/16/2577248/prosecutions-closing-luistro-cites-defenses-10-ampaws-saras-saln-discrepancies'],
@@ -386,12 +391,19 @@ const EL_TRIAL = {
   ],
   // Short version for the top of the screen; `details` below is the full day-by-day log.
   brief: [
-    'One charge is left: unexplained wealth. Prosecutors dropped the other three on October 13.',
-    'In closing arguments on December 16, prosecutors said her explanations were hollow and that ₱817.87 million is unexplained. The defense said that figure rests on assumptions and asked the court to acquit.',
-    'The working count is 14 of 20 votes to convict. Escudero said he will explain the final threshold before the roll call, based on a Senate report on which senators can take part.',
-    'The Supreme Court ruled 9–5 to leave that count to the Senate. Duterte and Sens. Robin Padilla and Bong Go asked it on December 14 to reconsider and require 16 votes. We found no report of a ruling as of the morning of December 17.',
+    'On December 17 the Senate convicted Sara Duterte of the one remaining charge, unexplained wealth. 15 senator-judges voted guilty, 4 not guilty, 1 abstained; 14 were needed.',
+    'She is removed as Vice President and barred from any government office, which ends her 2028 presidential run unless the judgment is overturned.',
+    'Her defense says it respects the decision but disagrees, and that its only option is the Supreme Court, on the vote threshold. A motion there to require 16 votes was still pending.',
+    'President Marcos will nominate a new Vice President from Congress; both chambers must confirm.',
   ],
-  stageSrc: [['GMA, Dec 17 (the verdict: preview)', 'https://www.gmanetwork.com/news/topstories/nation/1012834/sara-duterte-impeachment-trial-the-verdict/story/'],
+  stageSrc: [['GMA, Dec 17 (verdict; Marcos to name new VP)', 'https://www.gmanetwork.com/news/topstories/nation/1013007/marcos-bares-quality-he-s-looking-for-in-next-vp-after-sara-duterte-convicted/story/'],
+             ['Manila Bulletin, Dec 17 (votes by name; judgment)', 'https://mb.com.ph/2026/12/17/guilty-sara-dutertes-political-future-collapses-in-historic-senate-impeachment-court-verdict'],
+             ['Philstar, Dec 17 (verdict)', 'https://www.philstar.com/headlines/2026/12/17/2577479/sara-duterte-convicted-barred-office-historic-impeachment-vote'],
+             ['Manila Bulletin, Dec 17 (defense reaction)', 'https://mb.com.ph/2026/12/17/dutertes-defense-team-we-were-just-as-surprised-as-you'],
+             ['Inquirer, Dec 17 (defense: next steps not yet discussed)', 'https://newsinfo.inquirer.net/2359557/vp-sara-dutertes-team-says-it-still-needs-to-discuss-next-move'],
+             ['ABC News, Dec 17 (verdict; reactions)', 'https://www.abc.net.au/news/2026-12-17/philippines-vice-president-sara-duterte-impeachment-vote/107509604'],
+             ['GMA, Dec 17 (live updates: threshold, first votes)', 'https://www.gmanetwork.com/news/topstories/nation/1012898/live-updates-sara-duterte-impeachment-trial-the-verdict-dec-17-2026/story/'],
+             ['GMA, Dec 17 (the verdict: preview)', 'https://www.gmanetwork.com/news/topstories/nation/1012834/sara-duterte-impeachment-trial-the-verdict/story/'],
              ['Inquirer, Dec 17 (vote on the final question; procedure)', 'https://newsinfo.inquirer.net/2358923/impeach-court-votes-on-final-question-today'],
              ['Philstar, Dec 17 (threshold; separate vote on disqualification)', 'https://www.philstar.com/headlines/2026/12/17/2577350/permanent-dq-automatic-conviction-senators-decide'],
              ['Philstar, Dec 17 (prosecution’s closing)', 'https://www.philstar.com/headlines/2026/12/17/2577355/prosecution-look-evidence-not-ampaw'],
@@ -513,8 +525,10 @@ const EL_TRIAL = {
              ['Daily Tribune, SC petition', 'https://tribune.net.ph/amp/story/2026/11/04/osg-urges-sc-to-junk-petition-vs-sara-impeachment-voting-threshold']],
   seats: {
     total: 24, eligible: 20, needed: 14,
-    note: 'On September 23 the court voted 13–1 to count two-thirds of the senators able to take part, not of all 24. Four are not taking part: Jinggoy Estrada and Rodante Marcoleta (detained in separate plunder cases), Bato dela Rosa (has not attended, amid an ICC arrest order) and Loren Legarda (on leave since August). Two-thirds of 20 is 13.3, so 14 votes convict. Before that ruling, 16 were needed. The court has not formally named who is excluded. On December 9 the Supreme Court denied the petitions against this rule; a motion to reconsider was filed on December 14. The number could still change: Philstar notes that with 22 eligible senators, 15 votes would be needed. Dela Rosa and Legarda could vote only if they appear in person, and both face arrest warrants in separate cases. Legarda’s lawyer said on December 16 that she will not attend.',
-    src: [['Philstar, Dec 16 (Legarda, dela Rosa)', 'https://www.philstar.com/headlines/2026/12/16/2577237/police-nbi-vow-arrest-legarda-dela-rosa-if-they-appear-impeach-vote'],
+    note: 'On September 23 the court voted 13–1 to count two-thirds of the senators able to take part, not of all 24. On December 17 Escudero confirmed 20 were able to vote, so 14 votes convicted. Four did not take part: Jinggoy Estrada and Rodante Marcoleta (detained in separate plunder cases), Bato dela Rosa (in hiding amid an ICC arrest order) and Loren Legarda (facing an arrest warrant in a separate case). The final vote was 15 guilty, 4 not guilty, 1 abstention. Under the old count of all 24 senators, 16 would have been needed. The Supreme Court upheld the 14-vote rule on December 9; a motion to reconsider, filed December 14, was still pending.',
+    src: [['GMA, Dec 17 (verdict; 20 senators able to take part)', 'https://www.gmanetwork.com/news/topstories/nation/1013007/marcos-bares-quality-he-s-looking-for-in-next-vp-after-sara-duterte-convicted/story/'],
+          ['ABC News, Dec 17', 'https://www.abc.net.au/news/2026-12-17/philippines-vice-president-sara-duterte-impeachment-vote/107509604'],
+          ['Philstar, Dec 16 (Legarda, dela Rosa)', 'https://www.philstar.com/headlines/2026/12/16/2577237/police-nbi-vow-arrest-legarda-dela-rosa-if-they-appear-impeach-vote'],
           ['Daily Tribune, Sep 23', 'https://tribune.net.ph/2026/09/23/when-16-is-not-16-senate-rewrites-impeach-math-2'],
           ['Asia News Network', 'https://asianews.network/2-3-rule-revisited-fewer-votes-needed-to-convict-philippine-vp-sara-duterte/'],
           ['Daily Tribune, Nov 5', 'https://tribune.net.ph/2026/11/05/luistro-warns-impeachment-chaos-looms-sans-sc-ruling'],
@@ -523,10 +537,13 @@ const EL_TRIAL = {
           ['Philstar, Dec 15 (motion)', 'https://www.philstar.com/headlines/2026/12/15/2577009/sara-duterte-2-senators-ask-supreme-court-restore-16-vote-impeachment-threshold']],
   },
   outcomes: [
-    'Convicted (14 or more votes): she is removed as Vice President and barred from public office, so she cannot run in 2028. Presiding officer Chiz Escudero said on December 13 that the Senate could vote separately on the ban from office, but that unless a senator-judge moves to do so it would impose removal and disqualification together, as in the 2012 Corona trial. President Marcos would nominate a new VP from the Senate or House, who needs a majority vote in each chamber.',
-    'Acquitted (13 or fewer): she stays in office and can run in 2028. She leads every presidential survey FactsPH tracks.',
+    'Convicted on December 17, 15–4 with one abstention. The judgment removes her as Vice President and disqualifies her from any government office, so she cannot run for president in 2028. A conviction is not a criminal finding; she still faces separate cases, including grave threats (Philstar, ABC News).',
+    'Next: President Marcos nominates a new Vice President from the Senate or House, who needs a majority of all members of each chamber and serves until June 30, 2028. Her defense says its only legal option is the Supreme Court, challenging the vote threshold; its motion for reconsideration there was pending.',
   ],
-  outcomesSrc: [['Reuters via BusinessDay', 'https://www.businessday.co.za/world/2026-11-09-explainer-where-does-philippine-vp-sara-dutertes-impeachment-trial-stand/'],
+  outcomesSrc: [['GMA, Dec 17 (verdict; Marcos)', 'https://www.gmanetwork.com/news/topstories/nation/1013007/marcos-bares-quality-he-s-looking-for-in-next-vp-after-sara-duterte-convicted/story/'],
+                ['Philstar, Dec 17 (verdict; succession)', 'https://www.philstar.com/headlines/2026/12/17/2577479/sara-duterte-convicted-barred-office-historic-impeachment-vote'],
+                ['Manila Bulletin, Dec 17 (defense)', 'https://mb.com.ph/2026/12/17/dutertes-defense-team-we-were-just-as-surprised-as-you'],
+                ['Reuters via BusinessDay', 'https://www.businessday.co.za/world/2026-11-09-explainer-where-does-philippine-vp-sara-dutertes-impeachment-trial-stand/'],
                 ['Daily Tribune, Oct 16', 'https://tribune.net.ph/2026/10/16/sara-barred-from-2028-race-if-convicted-prosecutor-insists'],
                 ['Philstar, Dec 14', 'https://www.philstar.com/headlines/2026/12/14/2576791/senate-court-may-vote-separately-saras-perpetual-disqualification-says-chiz']],
   opinion: [
@@ -647,14 +664,15 @@ const EL_TRIAL = {
     { date: '2026-12-15', text: 'The NBI says it will arrest Sen. Bato dela Rosa, who faces an ICC warrant, if he appears at the Senate for the vote.', src: 'https://www.philstar.com/headlines/2026/12/16/2577199/nbi-arrest-bato-if-he-appears-trial' },
     { date: '2026-12-16', text: 'Sen. Loren Legarda’s lawyer says she will not attend the vote. Police say they would serve her arrest warrant in a separate plunder case if she returns.', src: 'https://www.philstar.com/headlines/2026/12/16/2577237/police-nbi-vow-arrest-legarda-dela-rosa-if-they-appear-impeach-vote' },
     { date: '2026-12-16', text: 'Closing arguments. Luistro and Diokno speak for the prosecution, Sheila Sison for the defense. Escudero declares the case submitted for a vote.', src: 'https://www.gmanetwork.com/news/topstories/nation/1012858/sara-duterte-s-impeachment-case-now-submitted-for-voting-escudero/story/' },
-    { date: '2026-12-17', text: 'Senator-judges vote, 1 p.m.; the clerk of court expects it to end between 6 and 7 p.m. Working threshold 14 of 20, pending a Senate report on how many senators can take part.', src: 'https://www.gmanetwork.com/news/topstories/nation/1012221/senate-adjusts-schedule-for-dec-17-voting-on-sara-duterte-impeachment/story/', future: true },
+    { date: '2026-12-17', text: 'Verdict: 15 of 20 senator-judges vote guilty, 4 not guilty, 1 abstains. Duterte is removed as Vice President and barred from public office. The defense says it respects but disagrees with the decision.', src: 'https://www.gmanetwork.com/news/topstories/nation/1013007/marcos-bares-quality-he-s-looking-for-in-next-vp-after-sara-duterte-convicted/story/' },
+    { date: '2026-12-17', text: 'President Marcos says he will nominate a new Vice President from Congress “in the coming days.”', src: 'https://www.gmanetwork.com/news/topstories/nation/1013007/marcos-bares-quality-he-s-looking-for-in-next-vp-after-sara-duterte-convicted/story/' },
   ],
 };
 
 // Former President Rodrigo Duterte's crimes-against-humanity trial at the International Criminal Court.
 // Same shape as EL_TRIAL. Keep claims attributed; never present an allegation as a finding.
 const EL_ICC = {
-  asOf: '2026-12-17',
+  asOf: '2026-12-18',
   stage: 'The trial opened on November 30 in The Hague and Duterte pleaded not guilty. Five prosecution witnesses testified over nine hearing days; the court is on its year-end break and hearings resume on January 12, 2027.',
   brief: [
     'He faces three counts of crimes against humanity (murder and attempted murder) over drug-war killings from 2011 to 2019, when he was Davao City mayor and then president.',
@@ -1031,7 +1049,7 @@ const EL = (() => {
   const pct = (v, d = 1) => v == null ? '—' : (Math.round(v * 10 ** d) / 10 ** d).toFixed(d).replace(/\.0$/, '') + '%';
   const pts = v => Math.abs(v) < 0.05 ? '0.0' : (v > 0 ? '+' : '−') + Math.abs(v).toFixed(1);
   const C = k => EL_CANDS[k];
-  const STATUS = { declared: ['Declared', 'st-dec'], out: ['Ruled out', 'st-out'], undeclared: ['Not declared', 'st-und'] };
+  const STATUS = { declared: ['Declared', 'st-dec'], out: ['Ruled out', 'st-out'], barred: ['Barred from office', 'st-out'], undeclared: ['Not declared', 'st-und'] };
   const links = src => (src || []).map(([l, u]) => `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(l)} ↗</a>`).join(' · ');
 
   // ── Styles (uses FactsPH tokens from index.html) ──
@@ -1296,7 +1314,7 @@ const EL = (() => {
       <div class="el-card">
         <div class="el-lbl">The picture right now</div>
         <div class="el-h">${esc(C(top.key).name)} leads the poll average by ${lc ? lc.lead.toFixed(1) : '—'} points.</div>
-        <p class="el-p">${outs.length ? `But the next ${outs.length === 2 ? 'two names' : 'name'} in the surveys, ${outs.join(' and ')}, ${outs.length === 2 ? 'have both' : 'has'} publicly ruled out running. Pollsters keep asking about them, so their numbers measure goodwill more than a real race.` : ''}
+        <p class="el-p">${C(top.key).status === 'barred' ? `${esc(C(top.key).name)} was convicted by the Senate impeachment court on December 17, 2026 and is barred from public office, so she cannot run unless that is overturned. Every survey below was taken before the verdict. ` : ''}${outs.length ? `But the next ${outs.length === 2 ? 'two names' : 'name'} in the surveys, ${outs.join(' and ')}, ${outs.length === 2 ? 'have both' : 'has'} publicly ruled out running. Pollsters keep asking about them, so their numbers measure goodwill more than a real race.` : ''}
         The field becomes official only when candidates file in October 2027.</p>
         <div class="el-stat">
           <div><b>${EL.used.length}</b><span>surveys in the average (last 12 months)</span></div>
@@ -1367,6 +1385,7 @@ const EL = (() => {
       <div class="el-lbl">Chance of finishing first</div>
       <div class="el-seg" role="group" aria-label="How much can the race change">${SWINGS.map(x => `<button class="${x.k === swing ? 'on' : ''}" onclick="FactsElections.swing(${x.k})">${esc(x.label)}</button>`).join('')}</div>
       <p class="el-p" style="margin:8px 0 10px">${esc(S.note)}</p>
+      ${res.some(r => C(r.key).status === 'barred') ? `<div class="el-flag" style="margin-bottom:8px">${res.filter(r => C(r.key).status === 'barred').map(r => esc(C(r.key).name)).join(', ')} is barred from public office after the December 17, 2026 impeachment conviction. These chances use surveys taken before the verdict.</div>` : ''}
       ${rows}
       <div class="el-meta" style="display:block;margin-top:8px">Based on 20,000 simulated elections using the poll averages. Candidates asked about in only one survey are left out.</div>
     </div>
