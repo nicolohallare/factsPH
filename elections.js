@@ -10,7 +10,7 @@
    to show "New survey" alerts; if left out, `released` is used.
    ============================================================ */
 
-const EL_AS_OF = '2026-12-19'; // date the data below was last checked
+const EL_AS_OF = '2026-12-20'; // date the data below was last checked
 
 // ── Candidates ────────────────────────────────────────────────
 // status: 'declared' | 'out' (publicly ruled out) | 'barred' (disqualified from office) | 'undeclared'
@@ -295,7 +295,7 @@ const SEN_PEOPLE = {
 
 // ── Senate impeachment trial of Vice President Sara Duterte ──
 const EL_TRIAL = {
-  asOf: '2026-12-19',
+  asOf: '2026-12-20',
   stage: 'Sara Duterte was convicted on December 17: 15 of the 20 senator-judges able to vote found her guilty of the unexplained-wealth charge, one more than the 14 needed, which removes her as Vice President and disqualifies her from any government office. On December 18 she said she accepts the verdict; as of that day the Palace had no shortlist for a new Vice President.',
   details: [
     'Only Article II is left: assets and business interests the prosecution says were not declared in her SALN, at least ₱817.87 million. Prosecutors dropped the other three charges (confidential funds, bribery, threats) on October 13.',
@@ -323,6 +323,7 @@ const EL_TRIAL = {
     'On December 16, both sides gave closing arguments. For the prosecution, Rep. Gerville Luistro said ten defense explanations were “ampaw,” puffed rice that is mostly air, and set the couple’s combined after-tax income of ₱85.34 million for 2007–2025, from BIR records, against the ₱817.87 million she said is unexplained for 2022–2025; Philstar notes the two figures cover different periods. She said Duterte’s 32 million votes are “not a license to betray the people’s trust.” Rep. Chel Diokno said Duterte did not dispute the records used by forensic accountant Alexander Cabrera and admitted preparing her own SALN (Philstar). For the defense, lead counsel Sheila Sison said the estimate was “built on layers and layers of assumptions,” that Cabrera relied only on documents from the prosecution, that errors in the SALNs were honest mistakes later corrected, and that “evidence is weighed, not counted” (Daily Tribune, Philstar). She told the court, “The only duty therefore of this court, with all due respect, is to acquit” (GMA News). Escudero then declared the case submitted for a vote. He said he will explain the vote threshold before the roll call, based on a report from Senate President Sherwin Gatchalian on the senators’ status (Philstar). Spokesperson Reginald Tongol said removal and disqualification may be voted on separately (Inquirer). The court heard 27 prosecution and 12 defense witnesses and admitted 3,466 exhibits (Inquirer, Philstar). Sen. Loren Legarda’s lawyer, Antonio La Viña, said she will not attend because she would be arrested on her return (Philstar).',
     'On December 17 the senator-judges voted from 1 p.m., taking almost four hours. Escudero announced that 20 senators were able to take part, so 14 votes would convict. Fifteen voted guilty: Bam Aquino, Pia Cayetano, JV Ejercito, Chiz Escudero, Risa Hontiveros, Panfilo Lacson, Lito Lapid, Kiko Pangilinan, Tito Sotto, Erwin Tulfo, Raffy Tulfo, Joel Villanueva, Mark Villar, Juan Miguel Zubiri and, last, Senate President Sherwin Gatchalian. Four voted not guilty: Bong Go, Imee Marcos, Robin Padilla and Camille Villar. Sen. Alan Peter Cayetano said his vote was “for a mistrial”; it was recorded as an abstention. Bato dela Rosa, Jinggoy Estrada, Rodante Marcoleta and Loren Legarda did not take part (GMA News, Manila Bulletin, Philstar). Clerk of court Renato Bantug read the penalty: “removal from office and disqualification to hold any office under the Republic of the Philippines”; no separate vote on disqualification was reported. Escudero ordered copies of the judgment sent to Duterte, the House, the Office of the President, the Civil Service Commission and the Commission on Elections, and the court adjourned sine die (Manila Bulletin). It is the first time a Senate impeachment court has convicted an elected official (GMA News). Duterte did not attend. Defense spokesperson Michael Poa said the defense respects the decision, disagrees with it, and had not yet discussed next steps with her; he said the only remedy would be to go to the Supreme Court on the vote threshold, not the merits (Manila Bulletin, Inquirer, ABC News). The motion asking the Supreme Court to reconsider its 14-vote ruling, filed December 14, was still pending in the reports we opened. President Marcos said in a video statement that the Constitution prevailed and that he will nominate a new Vice President from among members of Congress “in the coming days”; the nominee needs a majority vote in each chamber (GMA News).',
     'On December 18, on the sidelines of a Mass in Davao City, Duterte said the verdict was “not surprising” and added: “I have accepted it. I did not encourage people to protest or to reject it.” She said, “There was no negotiation, there was no horse trading to get their votes,” and that she was not thinking about the 2028 election (The Freeman). AFP reports she said there were “many valid legal questions in the impeachment” and that people should wait for her lawyers to meet; she had not spoken to them since the verdict. UP law professor Michael Tiu Jr. said the judgment cannot be reversed and is immediately executory (GMA News), and former Justice Antonio Carpio said the pending motion for reconsideration at the Supreme Court will be dismissed as “moot and academic” (Daily Tribune); no Court action on the motion had been reported in the sources we opened. Palace press officer Claire Castro said Marcos has no shortlist yet for Vice President: “I haven’t been told the timeline yet,” adding that “this cannot be prolonged” (Philstar). Names reported as possible nominees include Senate President Sherwin Gatchalian, Speaker Faustino Dy III, Senate Majority Leader Juan Miguel Zubiri, Senate President Pro Tempore Tito Sotto and Sen. Lito Lapid; Sen. Chiz Escudero has said he is not interested (Philstar).',
+    'On December 19, Supreme Court spokesperson Camille Sue Mae Ting said the Court is not overly sensitive to public criticism (“Ang Korte Suprema ay hindi very sensitive sa public criticisms”) amid backlash over its rulings on the case. The petitioners’ motion for reconsideration of the December 9 ruling upholding the 14-vote threshold was still pending; the Court resumes regular sessions in January 2027 (Daily Tribune).',
   ],
   // Each card: the question, what each side says (attributed), and what witnesses/documents showed, as reported.
   evidence: [
@@ -394,10 +395,11 @@ const EL_TRIAL = {
   brief: [
     'On December 17 the Senate convicted Sara Duterte of the one remaining charge, unexplained wealth. 15 senator-judges voted guilty, 4 not guilty, 1 abstained; 14 were needed.',
     'She is removed as Vice President and barred from any government office, which ends her 2028 presidential run unless the judgment is overturned.',
-    'On December 18 Duterte said, “I have accepted it,” and that she did not encourage people to protest. She had not yet spoken to her lawyers and did not rule out legal action. Her defense had said its only option is the Supreme Court, on the vote threshold; a motion there to require 16 votes was still pending in the reports we opened.',
+    'On December 18 Duterte said, “I have accepted it,” and that she did not encourage people to protest. She had not yet spoken to her lawyers and did not rule out legal action. Her defense had said its only option is the Supreme Court, on the vote threshold; a motion there to require 16 votes was still pending, and the Court resumes regular sessions in January 2027 (Daily Tribune, Dec 19).',
     'President Marcos will nominate a new Vice President from Congress; both chambers must confirm. On December 18 the Palace said there was no shortlist or timeline yet.',
   ],
-  stageSrc: [['The Freeman, Dec 19 (Duterte accepts verdict)', 'https://www.philstar.com/the-freeman/cebu-business/2026/12/19/2577870/sara-accepts-guilty-verdict'],
+  stageSrc: [['Daily Tribune, Dec 19 (SC motion pending)', 'https://tribune.net.ph/2026/12/19/sc-welcomes-reasonable-criticism-amid-backlash-over-duterte-rulings'],
+             ['The Freeman, Dec 19 (Duterte accepts verdict)', 'https://www.philstar.com/the-freeman/cebu-business/2026/12/19/2577870/sara-accepts-guilty-verdict'],
              ['AFP via The Daily Star, Dec 19 (Duterte in Davao)', 'https://www.thedailystar.net/news/world/news/deposed-philippine-vp-says-she-accepts-senate-verdict-4364396'],
              ['Philstar, Dec 19 (Palace: no VP shortlist yet)', 'https://www.philstar.com/headlines/2026/12/19/2577806/palace-no-vp-shortlist-yet'],
              ['Philstar, Dec 18 (possible VP nominees)', 'https://www.philstar.com/headlines/2026/12/18/2577585/who-will-replace-sara-marcos-names-vp-in-coming-days'],
@@ -545,9 +547,10 @@ const EL_TRIAL = {
   },
   outcomes: [
     'Convicted on December 17, 15–4 with one abstention. The judgment removes her as Vice President and disqualifies her from any government office, so she cannot run for president in 2028. A conviction is not a criminal finding; she still faces separate cases, including grave threats (Philstar, ABC News).',
-    'Next: President Marcos nominates a new Vice President from the Senate or House, who needs a majority of all members of each chamber and serves until June 30, 2028. Her defense says its only legal option is the Supreme Court, challenging the vote threshold; its motion for reconsideration there was pending. On December 18 Duterte said she accepts the verdict but did not rule out legal action, and the Palace said it had no shortlist or timeline yet.',
+    'Next: President Marcos nominates a new Vice President from the Senate or House, who needs a majority of all members of each chamber and serves until June 30, 2028. Her defense says its only legal option is the Supreme Court, challenging the vote threshold; its motion for reconsideration there was still pending on December 19, with the Court due to resume regular sessions in January 2027. On December 18 Duterte said she accepts the verdict but did not rule out legal action, and the Palace said it had no shortlist or timeline yet.',
   ],
-  outcomesSrc: [['The Freeman, Dec 19 (Duterte accepts verdict)', 'https://www.philstar.com/the-freeman/cebu-business/2026/12/19/2577870/sara-accepts-guilty-verdict'],
+  outcomesSrc: [['Daily Tribune, Dec 19 (SC motion pending)', 'https://tribune.net.ph/2026/12/19/sc-welcomes-reasonable-criticism-amid-backlash-over-duterte-rulings'],
+                ['The Freeman, Dec 19 (Duterte accepts verdict)', 'https://www.philstar.com/the-freeman/cebu-business/2026/12/19/2577870/sara-accepts-guilty-verdict'],
                 ['Philstar, Dec 19 (Palace: no VP shortlist yet)', 'https://www.philstar.com/headlines/2026/12/19/2577806/palace-no-vp-shortlist-yet'],
                 ['GMA, Dec 17 (verdict; Marcos)', 'https://www.gmanetwork.com/news/topstories/nation/1013007/marcos-bares-quality-he-s-looking-for-in-next-vp-after-sara-duterte-convicted/story/'],
                 ['Philstar, Dec 17 (verdict; succession)', 'https://www.philstar.com/headlines/2026/12/17/2577479/sara-duterte-convicted-barred-office-historic-impeachment-vote'],
@@ -684,13 +687,14 @@ const EL_TRIAL = {
     { date: '2026-12-17', text: 'Verdict: 15 of 20 senator-judges vote guilty, 4 not guilty, 1 abstains. Duterte is removed as Vice President and barred from public office. The defense says it respects but disagrees with the decision.', src: 'https://www.gmanetwork.com/news/topstories/nation/1013007/marcos-bares-quality-he-s-looking-for-in-next-vp-after-sara-duterte-convicted/story/' },
     { date: '2026-12-17', text: 'President Marcos says he will nominate a new Vice President from Congress “in the coming days.”', src: 'https://www.gmanetwork.com/news/topstories/nation/1013007/marcos-bares-quality-he-s-looking-for-in-next-vp-after-sara-duterte-convicted/story/' },
     { date: '2026-12-18', text: 'Duterte says in Davao City that she accepts the verdict and did not encourage protests; she has not yet met her lawyers. The Palace says Marcos has no shortlist for Vice President yet.', src: 'https://www.philstar.com/the-freeman/cebu-business/2026/12/19/2577870/sara-accepts-guilty-verdict' },
+    { date: '2026-12-19', text: 'Supreme Court spokesperson says the Court is not overly sensitive to criticism of its rulings on the case. The motion to restore the 16-vote threshold is still pending; regular sessions resume in January 2027.', src: 'https://tribune.net.ph/2026/12/19/sc-welcomes-reasonable-criticism-amid-backlash-over-duterte-rulings' },
   ],
 };
 
 // Former President Rodrigo Duterte's crimes-against-humanity trial at the International Criminal Court.
 // Same shape as EL_TRIAL. Keep claims attributed; never present an allegation as a finding.
 const EL_ICC = {
-  asOf: '2026-12-19',
+  asOf: '2026-12-20',
   stage: 'The trial opened on November 30 in The Hague and Duterte pleaded not guilty. Five prosecution witnesses testified over nine hearing days; hearings resume on January 12, 2027, with shorter days that the judges ordered on December 17 after the defense cited his declining health.',
   brief: [
     'He faces three counts of crimes against humanity (murder and attempted murder) over drug-war killings from 2011 to 2019, when he was Davao City mayor and then president.',
@@ -698,7 +702,8 @@ const EL_ICC = {
     'In December the judges allowed prosecutors to use the recorded testimony of two more witnesses, who are expected to appear in court between January 12 and February 19, 2027. They refused to let prosecutors add 10 late pieces of evidence.',
     'He has been in ICC detention in The Hague since his arrest in March 2025. On October 8 the judges found him fit to stand trial and denied his request for release. On December 17, after the defense said his condition had declined, the judges cut hearings to two 1.5-hour sessions, four days a week, “as a matter of prudence”; they refused extra week-long breaks because the court’s medical officer had advised no change.',
   ],
-  stageSrc: [['GMA, Dec 18 (revised hearing schedule)', 'https://www.gmanetwork.com/news/topstories/nation/1013104/icc-revises-hearing-schedule-for-rodrigo-duterte-s-trial/story/'],
+  stageSrc: [['GMA, Dec 19 (P-0002 filing)', 'https://www.gmanetwork.com/news/topstories/nation/1013162/icc-prosecutors-seek-to-retain-ex-davao-cop-s-testimony-in-rodrigo-duterte-case/story/'],
+             ['GMA, Dec 18 (revised hearing schedule)', 'https://www.gmanetwork.com/news/topstories/nation/1013104/icc-revises-hearing-schedule-for-rodrigo-duterte-s-trial/story/'],
              ['GMA, Dec 15 (recorded testimony of P-0019 and P-0025 allowed)', 'https://www.gmanetwork.com/news/topstories/nation/1012753/witnesses-on-dds-kian-and-parojinog-killings-allowed-into-rodrigo-duterte-s-icc-case/story/'],
              ['Inquirer, Dec 15 (recorded testimony)', 'https://newsinfo.inquirer.net/2358277/icc-chamber-oks-submission-of-recorded-testimonies-of-2-witnesses'],
              ['GMA, Dec 15 (late evidence rejected)', 'https://www.gmanetwork.com/news/topstories/nation/1012710/icc-rejects-prosecution-s-plea-to-add-evidence-in-rodrigo-duterte-trial/story/'],
@@ -800,6 +805,12 @@ const EL_ICC = {
       src: [['GMA, Dec 15 (recorded testimony)', 'https://www.gmanetwork.com/news/topstories/nation/1012753/witnesses-on-dds-kian-and-parojinog-killings-allowed-into-rodrigo-duterte-s-icc-case/story/'],
             ['Inquirer, Dec 15 (recorded testimony)', 'https://newsinfo.inquirer.net/2358277/icc-chamber-oks-submission-of-recorded-testimonies-of-2-witnesses'],
             ['GMA, Dec 15 (late evidence)', 'https://www.gmanetwork.com/news/topstories/nation/1012710/icc-rejects-prosecution-s-plea-to-add-evidence-in-rodrigo-duterte-trial/story/']] },
+    { q: 'Should a former Davao policeman’s written statement be admitted?',
+      pros: ['Prosecutors want to use the prior statement of witness P-0002, described in public filings as a former Davao City police officer and alleged member of the “Davao Death Squad.” In a December 11 reply, made public about a week later, Acting Prosecutor Mame Mandiaye Niang said the defense “does not accurately characterize P-0002’s evidence,” that its assertions “are unsupported, and have no bearing on the reliability of P-0002’s evidence,” and that P-0002 read his affidavit page by page before signing it.'],
+      def: ['In a November 12 filing, defense counsel Peter Haynes asked the judges to exclude the evidence, citing “serious deficiencies in the reliability and probative value,” and said the statement portrays a witness who is “emotionally unstable” and “deeply hostile towards Mr Duterte,” pointing to handwritten notes it said contained insults aimed at him.'],
+      record: ['No ruling on P-0002’s evidence had been reported as of December 19.'],
+      src: [['GMA, Dec 19', 'https://www.gmanetwork.com/news/topstories/nation/1013162/icc-prosecutors-seek-to-retain-ex-davao-cop-s-testimony-in-rodrigo-duterte-case/story/'],
+            ['Inquirer, Dec 19', 'https://globalnation.inquirer.net/353201/icc-prosecutors-accuse-duterte-lawyers-of-vilifying-key-dds-witness']] },
     { q: 'Can the ICC try him after the Philippines left?',
       pros: ['Prosecutors say the court can try crimes committed while the Philippines was still a member.'],
       def: ['The defense argues the case belongs in the Philippines and “should not be here.”'],
@@ -858,6 +869,7 @@ const EL_ICC = {
     { date: '2026-12-15', text: 'A decision is made public allowing the recorded testimony of two witnesses, P-0019 and P-0025, provided they appear in court and consent. GMA dates the decision December 14; the Inquirer and Philstar say December 15.', src: 'https://www.gmanetwork.com/news/topstories/nation/1012753/witnesses-on-dds-kian-and-parojinog-killings-allowed-into-rodrigo-duterte-s-icc-case/story/' },
     { date: '2026-12-15', text: 'The court’s Registry publishes 50 email threads from September to November on how the trial was prepared. They show the judges refused to let Duterte’s lawyers enter his plea for him, but let him stay seated while the charges were read.', src: 'https://www.gmanetwork.com/news/topstories/nation/1012894/unsealed-icc-emails-shed-light-on-behind-the-scenes-rulings-in-rodrigo-duterte-trial/story/' },
     { date: '2026-12-17', text: 'Judges partly grant a defense request citing Duterte’s declining health: from January, two 1.5-hour sessions a day, four days a week, usually no Wednesdays. They refuse extra week-long breaks, saying the medical officer advised no change. The prosecution and victims’ lawyers had opposed parts of the request.', src: 'https://www.gmanetwork.com/news/topstories/nation/1013104/icc-revises-hearing-schedule-for-rodrigo-duterte-s-trial/story/' },
+    { date: '2026-12-19', text: 'A December 11 prosecution reply is made public asking the judges to reject the defense’s bid to exclude the statement of P-0002, a former Davao City policeman; prosecutors call the defense claims “baseless speculation.” No ruling yet.', src: 'https://globalnation.inquirer.net/353201/icc-prosecutors-accuse-duterte-lawyers-of-vilifying-key-dds-witness' },
     { date: '2027-01-12', text: 'Trial resumes after the winter recess, on the shorter schedule. The first evidence block runs to February 19; the next are March 1–24 and April 5–30.', src: 'https://www.gmanetwork.com/news/topstories/nation/1013104/icc-revises-hearing-schedule-for-rodrigo-duterte-s-trial/story/', future: true },
   ],
 };
