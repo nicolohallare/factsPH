@@ -10,7 +10,7 @@
    to show "New survey" alerts; if left out, `released` is used.
    ============================================================ */
 
-const EL_AS_OF = '2026-12-21'; // date the data below was last checked
+const EL_AS_OF = '2026-12-22'; // date the data below was last checked
 
 // ── Candidates ────────────────────────────────────────────────
 // status: 'declared' | 'out' (publicly ruled out) | 'barred' (disqualified from office) | 'undeclared'
@@ -295,8 +295,8 @@ const SEN_PEOPLE = {
 
 // ── Senate impeachment trial of Vice President Sara Duterte ──
 const EL_TRIAL = {
-  asOf: '2026-12-21',
-  stage: 'Sara Duterte was convicted on December 17: 15 of the 20 senator-judges able to vote found her guilty of the unexplained-wealth charge, one more than the 14 needed, which removes her as Vice President and disqualifies her from any government office. On December 18 she said she accepts the verdict; on December 20, Palace sources told GMA News that President Marcos would announce his choice for Vice President on December 21.',
+  asOf: '2026-12-22',
+  stage: 'Sara Duterte was convicted on December 17: 15 of the 20 senator-judges able to vote found her guilty of the unexplained-wealth charge, one more than the 14 needed, which removes her as Vice President and disqualifies her from any government office. On December 21 President Marcos nominated Sen. Vicente “Tito” Sotto III, who voted to convict, to replace her; Congress must confirm him, and Senate President Sherwin Gatchalian said the Senate is aiming to vote on December 23.',
   details: [
     'Only Article II is left: assets and business interests the prosecution says were not declared in her SALN, at least ₱817.87 million. Prosecutors dropped the other three charges (confidential funds, bribery, threats) on October 13.',
     'The defense started on November 9. Witnesses so far include local assessors, a GenCorp lawyer who said Duterte received ₱2.14 million from a Jollibee branch investment with no written records, and people explaining specific card charges. By November 12 the defense had dropped all 16 of its bank witnesses; the prosecution said it had wanted to question the last of them, a BPI official, about records suggesting dollar accounts.',
@@ -396,9 +396,11 @@ const EL_TRIAL = {
     'On December 17 the Senate convicted Sara Duterte of the one remaining charge, unexplained wealth. 15 senator-judges voted guilty, 4 not guilty, 1 abstained; 14 were needed.',
     'She is removed as Vice President and barred from any government office, which ends her 2028 presidential run unless the judgment is overturned.',
     'On December 18 Duterte said, “I have accepted it,” and that she did not encourage people to protest. She had not yet spoken to her lawyers and did not rule out legal action. Her defense had said its only option is the Supreme Court, on the vote threshold; a motion there to require 16 votes was still pending, and the Court resumes regular sessions in January 2027 (Daily Tribune, Dec 19).',
-    'President Marcos will nominate a new Vice President from Congress; both chambers must confirm. On December 18 the Palace said there was no shortlist or timeline yet; on December 20, Palace sources told GMA News he would announce his choice on December 21.',
+    'On December 21 President Marcos nominated Sen. Vicente “Tito” Sotto III, Senate President Pro Tempore and one of the 15 who voted guilty, as Vice President. He needs a majority of each chamber of Congress, voting separately; Senate President Sherwin Gatchalian said the Senate is aiming for December 23, its last session day of the year. If confirmed, Sotto serves until June 30, 2028.',
   ],
-  stageSrc: [['GMA, Dec 20 (Palace sources: VP pick to be announced Dec 21)', 'https://www.gmanetwork.com/news/topstories/nation/1013219/marcos-to-announce-new-vice-president-on-dec-21/story/'],
+  stageSrc: [['Inquirer, Dec 21 (Sotto nominated)', 'https://newsinfo.inquirer.net/2360813/marcos-nominates-tito-sotto-as-next-vice-president'],
+             ['Inquirer, Dec 21 (Senate eyes Dec 23 confirmation)', 'https://newsinfo.inquirer.net/2361022/senate-eyes-sottos-confirmation-as-vice-president-on-wednesday'],
+             ['GMA, Dec 20 (Palace sources: VP pick to be announced Dec 21)', 'https://www.gmanetwork.com/news/topstories/nation/1013219/marcos-to-announce-new-vice-president-on-dec-21/story/'],
              ['Daily Tribune, Dec 19 (SC motion pending)', 'https://tribune.net.ph/2026/12/19/sc-welcomes-reasonable-criticism-amid-backlash-over-duterte-rulings'],
              ['The Freeman, Dec 19 (Duterte accepts verdict)', 'https://www.philstar.com/the-freeman/cebu-business/2026/12/19/2577870/sara-accepts-guilty-verdict'],
              ['AFP via The Daily Star, Dec 19 (Duterte in Davao)', 'https://www.thedailystar.net/news/world/news/deposed-philippine-vp-says-she-accepts-senate-verdict-4364396'],
@@ -548,9 +550,12 @@ const EL_TRIAL = {
   },
   outcomes: [
     'Convicted on December 17, 15–4 with one abstention. The judgment removes her as Vice President and disqualifies her from any government office, so she cannot run for president in 2028. A conviction is not a criminal finding; she still faces separate cases, including grave threats (Philstar, ABC News).',
-    'Next: President Marcos nominates a new Vice President from the Senate or House, who needs a majority of all members of each chamber and serves until June 30, 2028. Her defense says its only legal option is the Supreme Court, challenging the vote threshold; its motion for reconsideration there was still pending on December 19, with the Court due to resume regular sessions in January 2027. On December 18 Duterte said she accepts the verdict but did not rule out legal action, and the Palace said it had no shortlist or timeline yet.',
+    'Next: on December 21 President Marcos nominated Sen. Vicente “Tito” Sotto III as Vice President. He needs a majority of all members of each chamber, voting separately, and would serve until June 30, 2028; Senate President Sherwin Gatchalian said the Senate is aiming to vote on December 23. If Sotto leaves the Senate, Comelec chairman George Garcia said his seat would be filled at the May 2028 election, with 13 senators elected and the 13th serving only until 2031 (Philstar). Her defense says its only legal option is the Supreme Court, challenging the vote threshold; its motion for reconsideration there was still pending on December 19, with the Court due to resume regular sessions in January 2027. On December 18 Duterte said she accepts the verdict but did not rule out legal action.',
   ],
-  outcomesSrc: [['Daily Tribune, Dec 19 (SC motion pending)', 'https://tribune.net.ph/2026/12/19/sc-welcomes-reasonable-criticism-amid-backlash-over-duterte-rulings'],
+  outcomesSrc: [['Inquirer, Dec 21 (Sotto nominated)', 'https://newsinfo.inquirer.net/2360813/marcos-nominates-tito-sotto-as-next-vice-president'],
+                ['Inquirer, Dec 21 (Senate eyes Dec 23 confirmation)', 'https://newsinfo.inquirer.net/2361022/senate-eyes-sottos-confirmation-as-vice-president-on-wednesday'],
+                ['Philstar, Dec 21 (Sotto; Comelec on Senate seat)', 'https://www.philstar.com/headlines/2026/12/21/2578254/tito-sotto-named-vice-president'],
+                ['Daily Tribune, Dec 19 (SC motion pending)', 'https://tribune.net.ph/2026/12/19/sc-welcomes-reasonable-criticism-amid-backlash-over-duterte-rulings'],
                 ['The Freeman, Dec 19 (Duterte accepts verdict)', 'https://www.philstar.com/the-freeman/cebu-business/2026/12/19/2577870/sara-accepts-guilty-verdict'],
                 ['Philstar, Dec 19 (Palace: no VP shortlist yet)', 'https://www.philstar.com/headlines/2026/12/19/2577806/palace-no-vp-shortlist-yet'],
                 ['GMA, Dec 17 (verdict; Marcos)', 'https://www.gmanetwork.com/news/topstories/nation/1013007/marcos-bares-quality-he-s-looking-for-in-next-vp-after-sara-duterte-convicted/story/'],
@@ -691,13 +696,15 @@ const EL_TRIAL = {
     { date: '2026-12-19', text: 'Supreme Court spokesperson says the Court is not overly sensitive to criticism of its rulings on the case. The motion to restore the 16-vote threshold is still pending; regular sessions resume in January 2027.', src: 'https://tribune.net.ph/2026/12/19/sc-welcomes-reasonable-criticism-amid-backlash-over-duterte-rulings' },
     { date: '2026-12-19', text: 'Sen. Panfilo Lacson says in a radio interview that Sen. Migz Zubiri, who voted guilty, got a phone call shortly before the verdict pressuring him to acquit, with a promise Lacson calls “quite substantial.” Lacson does not say who called or what was offered; Zubiri had not responded publicly as of December 20.', src: 'https://newsinfo.inquirer.net/2360833/zubiri-offered-substantial-promise-to-spare-sara-duterte-lacson' },
     { date: '2026-12-20', text: 'Palace sources tell GMA News that President Marcos will announce his choice for Vice President on December 21; Congress must confirm the nominee.', src: 'https://www.gmanetwork.com/news/topstories/nation/1013219/marcos-to-announce-new-vice-president-on-dec-21/story/' },
+    { date: '2026-12-21', text: 'President Marcos nominates Sen. Vicente “Tito” Sotto III, Senate President Pro Tempore and one of the 15 who voted to convict, as Vice President, “subject to confirmation by both Houses of Congress.” Senate President Sherwin Gatchalian says the Senate is aiming to confirm him on December 23.', src: 'https://newsinfo.inquirer.net/2360813/marcos-nominates-tito-sotto-as-next-vice-president' },
+    { date: '2026-12-23', text: 'Target date for Congress to vote on Sotto’s confirmation (majority of each chamber, voting separately), per Senate President Gatchalian and Sen. Lacson; also the Senate’s last session day of the year.', src: 'https://newsinfo.inquirer.net/2361022/senate-eyes-sottos-confirmation-as-vice-president-on-wednesday', future: true },
   ],
 };
 
 // Former President Rodrigo Duterte's crimes-against-humanity trial at the International Criminal Court.
 // Same shape as EL_TRIAL. Keep claims attributed; never present an allegation as a finding.
 const EL_ICC = {
-  asOf: '2026-12-21',
+  asOf: '2026-12-22',
   stage: 'The trial opened on November 30 in The Hague and Duterte pleaded not guilty. Five prosecution witnesses testified over nine hearing days; hearings resume on January 12, 2027, with shorter days that the judges ordered on December 17 after the defense cited his declining health.',
   brief: [
     'He faces three counts of crimes against humanity (murder and attempted murder) over drug-war killings from 2011 to 2019, when he was Davao City mayor and then president.',
@@ -872,7 +879,7 @@ const EL_ICC = {
     { date: '2026-12-15', text: 'A decision is made public allowing the recorded testimony of two witnesses, P-0019 and P-0025, provided they appear in court and consent. GMA dates the decision December 14; the Inquirer and Philstar say December 15.', src: 'https://www.gmanetwork.com/news/topstories/nation/1012753/witnesses-on-dds-kian-and-parojinog-killings-allowed-into-rodrigo-duterte-s-icc-case/story/' },
     { date: '2026-12-15', text: 'The court’s Registry publishes 50 email threads from September to November on how the trial was prepared. They show the judges refused to let Duterte’s lawyers enter his plea for him, but let him stay seated while the charges were read.', src: 'https://www.gmanetwork.com/news/topstories/nation/1012894/unsealed-icc-emails-shed-light-on-behind-the-scenes-rulings-in-rodrigo-duterte-trial/story/' },
     { date: '2026-12-17', text: 'Judges partly grant a defense request citing Duterte’s declining health: from January, two 1.5-hour sessions a day, four days a week, usually no Wednesdays. They refuse extra week-long breaks, saying the medical officer advised no change. The prosecution and victims’ lawyers had opposed parts of the request; in a December 15 filing, prosecutors opposed a March 22–24 break because witnesses are scheduled, but did not object to a February 1–5 recess (DZRH, which dates the decision December 18).', src: 'https://www.gmanetwork.com/news/topstories/nation/1013104/icc-revises-hearing-schedule-for-rodrigo-duterte-s-trial/story/' },
-    { date: '2026-12-19', text: 'A December 11 prosecution reply is made public asking the judges to reject the defense’s bid to exclude the statement of P-0002, a former Davao City policeman; prosecutors call the defense claims “baseless speculation.” No ruling yet.', src: 'https://globalnation.inquirer.net/353201/icc-prosecutors-accuse-duterte-lawyers-of-vilifying-key-dds-witness' },
+    { date: '2026-12-19', text: 'A December 11 prosecution reply is made public asking the judges to reject the defense’s bid to exclude the statement of P-0002, a former Davao City policeman; prosecutors call the defense claims “baseless speculation.” No ruling yet. GMA says the reply was filed December 11 and published in redacted form seven days later; Philstar (December 21) describes it as a response dated December 18.', src: 'https://globalnation.inquirer.net/353201/icc-prosecutors-accuse-duterte-lawyers-of-vilifying-key-dds-witness' },
     { date: '2027-01-12', text: 'Trial resumes after the winter recess, on the shorter schedule. The first evidence block runs to February 19; the next are March 1–24 and April 5–30.', src: 'https://www.gmanetwork.com/news/topstories/nation/1013104/icc-revises-hearing-schedule-for-rodrigo-duterte-s-trial/story/', future: true },
   ],
 };
