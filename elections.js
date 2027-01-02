@@ -10,7 +10,7 @@
    to show "New survey" alerts; if left out, `released` is used.
    ============================================================ */
 
-const EL_AS_OF = '2027-01-01'; // date the data below was last checked
+const EL_AS_OF = '2027-01-02'; // date the data below was last checked
 
 // ── Candidates ────────────────────────────────────────────────
 // status: 'declared' | 'out' (publicly ruled out) | 'barred' (disqualified from office) | 'undeclared'
@@ -312,7 +312,7 @@ const SEN_PEOPLE = {
 
 // ── Senate impeachment trial of Vice President Sara Duterte ──
 const EL_TRIAL = {
-  asOf: '2027-01-01',
+  asOf: '2027-01-02',
   stage: 'Sara Duterte was convicted on December 17: 15 of the 20 senator-judges able to vote found her guilty of the unexplained-wealth charge, one more than the 14 needed, which removed her as Vice President and disqualifies her from any government office. On December 23 the Senate and the House separately confirmed Sen. Vicente “Tito” Sotto III, President Marcos’ nominee, as Vice President, and he took his oath on December 24. Motions asking the Supreme Court to require 16 votes are still pending, and the Court says it has issued no restraining order; Duterte says she is still Vice President, while Sotto calls the conviction “final and unappealable.”',
   details: [
     'Only Article II is left: assets and business interests the prosecution says were not declared in her SALN, at least ₱817.87 million. Prosecutors dropped the other three charges (confidential funds, bribery, threats) on October 13.',
@@ -351,6 +351,7 @@ const EL_TRIAL = {
     'Found late: on December 15, lawyer Israelito Torreon, counsel for Sens. Robin Padilla and Bong Go, told DZRH that Duterte was not part of their motion for reconsideration in G.R. No. E-08751 (“hindi po kasali si VP Sara Duterte”), and that her name appears in the case title only because the two petitions were consolidated. Philstar and the Inquirer had reported the December 14 motion as filed by Duterte together with the two senators; we have not confirmed whether she filed a separate motion of her own.',
     'On December 30, Vice President Sotto said Duterte cannot reclaim the vice presidency, calling the impeachment court’s decision “final and unappealable” (Philstar, Dec 31). Prosecutor Rep. Terry Ridon said “it seems the former vice president is still in the denial stage” and that the outcome leaves her no legal recourse; Rep. Zia Alonto Adiong said her defense failed to convince the senator-judges and the public, adding, “It is clear that she is guilty” (Inquirer, Dec 30). Rep. Leila de Lima called for prayers that “she may accept reality and accept the accountability process” (Philstar, Dec 31). Duterte ally Jimmy Bondoc, a lawyer, raised the possibility of a quo warranto petition against Sotto, citing what he called irregularities in the December 23 confirmation (only nine of 24 senators physically present and approval by acclamation rather than a roll call) and possible omissions in Sotto’s SALN; Duterte said she had not yet met her lawyers about her next move (Philstar, Dec 31). Retired Senior Associate Justice Antonio Carpio told ABS-CBN News that only the Solicitor General or a person claiming the office can file quo warranto, that a petition against Sotto would be “dismissed outright,” and that there is “no more legal remedy” to restore Duterte (as reported by Philstar, Dec 31). As of December 31 we found no report of a new court filing; the Supreme Court motions on the vote threshold remain pending.',
     'On December 21, political analyst Malou Tiquia appeared at the NBI with her lawyer over her claim that senator-judges were offered ₱3 billion each to convict Duterte; she did not name her source and submitted the same explanation she had filed with the impeachment court, invoking the Sotto Law, which protects journalists’ confidential sources (Philstar, Dec 25; Daily Tribune, Dec 29). NBI Director Melvin Matibag said on December 23 that her use of “him” in an earlier interview may point to two senators, whom he did not name, and questioned whether the Sotto Law covers her; he said she is neither an accused nor a subject of the investigation and that the bureau wants to find out whether any senator-judge accepted an offer, not who her source is (Philstar; GMA News, Dec 28). On December 29 he said her reply was not enough (“Hindi po sapat para sa amin”) and that the NBI plans to subpoena her again in the first or second week of January; if she does not explain, it will send a report with recommendations to the Justice Department (Daily Tribune).',
+    'On December 31, speaking in The Hague, where she was visiting her father, Duterte called the ₱7.2-trillion 2027 budget “para sa pamamulitika” (for politicking) in a pre-election year (GMA News). Philstar (January 1) reports her saying, “There were many politicians who profited from destroying my name, and they used government funds”; she did not name them. Neither report describes a new court filing by her side. Found late: on December 21 the Justice Department said her arraignment in a separate case, grave threats over her November 2024 remarks about President Marcos, the First Lady and former Speaker Martin Romualdez, is set for January 29, 2027, at 8:30 a.m. at the Quezon City Regional Trial Court; she has denied the allegations, and Justice Secretary Fredderick Vida said the case will proceed after her conviction (Inquirer).',
   ],
   // Each card: the question, what each side says (attributed), and what witnesses/documents showed, as reported.
   evidence: [
@@ -425,7 +426,10 @@ const EL_TRIAL = {
     'Duterte said on December 18 that she accepted the verdict, but on December 25 that her side would “shift the battle within the courts,” and on December 29 that she is “still the Vice President” and would run for president “if the Lord permits” (Inquirer; GMA News). Sotto calls the conviction “final and unappealable”; an ally of Duterte has floated a quo warranto petition against him, which retired Justice Antonio Carpio says would be “dismissed outright” (Philstar, Dec 31). Motions asking the Supreme Court to require 16 votes remain pending; the Court said on December 23 it has issued no restraining or status quo ante order (PNA).',
     'On December 21 President Marcos nominated Sen. Vicente “Tito” Sotto III, one of the 15 who voted guilty, as Vice President. On December 23 the Senate adopted the confirming resolution “without objection” and the House approved it by voice vote, so no tallies were recorded (PNA, SunStar); opposition senators did not attend the Senate vote (Daily Tribune). Sotto took his oath before Senior Associate Justice Marvic Leonen at the Supreme Court on December 24 and will serve until June 30, 2028 (Philstar, Inquirer).',
   ],
-  stageSrc: [['Daily Tribune, Dec 29 (NBI to subpoena Tiquia again in January)', 'https://tribune.net.ph/2026/12/29/nbi-to-issue-another-subpoena-to-tiquia-in-january'],
+  stageSrc: [['Philstar, Jan 1 (Duterte: politicians profited from destroying my name)', 'https://www.philstar.com/headlines/2027/01/01/2580285/politicians-divide-spoils-budget-sara'],
+             ['GMA, Dec 31 (Duterte on 2027 budget)', 'https://www.gmanetwork.com/news/topstories/nation/1014216/sara-duterte-says-she-s-too-old-to-believe-in-new-year-s-resolutions/story/'],
+             ['Inquirer, Dec 21 (grave-threats arraignment Jan 29)', 'https://newsinfo.inquirer.net/2361070/doj-sara-dutertes-arraignment-on-grave-threats-set-for-january'],
+             ['Daily Tribune, Dec 29 (NBI to subpoena Tiquia again in January)', 'https://tribune.net.ph/2026/12/29/nbi-to-issue-another-subpoena-to-tiquia-in-january'],
              ['GMA, Dec 28 (NBI summons Tiquia again)', 'https://www.gmanetwork.com/news/topstories/nation/1013958/nbi-summons-malou-tiquia-again-to-explain-p3-billion-bribery-claims/story/'],
              ['Philstar, Dec 25 (NBI: claim may point to 2 senators)', 'https://www.philstar.com/metro/2026/12/25/2579036/nbi-tiquias-p3-billion-bribe-claim-points-2-senators'],
              ['Philstar, Dec 31 (Sotto: “final and unappealable”; Carpio on quo warranto)', 'https://www.philstar.com/headlines/2026/12/31/2580129/sotto-saras-ouster-final-unappealable'],
@@ -763,13 +767,15 @@ const EL_TRIAL = {
     { date: '2026-12-26', text: 'Prosecutor Rep. Terry Ridon says Duterte, having accepted the verdict, accepted its legal and political consequences, and would be “grasping at straws” to challenge her conviction or Sotto’s succession.', src: 'https://gmanetwork.com/news/topstories/nation/1013773/sara-duterte-grasping-at-straws-in-possible-challenge-to-impeachment-conviction-ridon/story' },
     { date: '2026-12-29', text: 'In The Hague, Duterte says she is “still the Vice President” and that she will run for president “if the Lord permits.”', src: 'https://www.gmanetwork.com/news/topstories/nation/1014085/sara-duterte-says-she-is-still-vp-leaves-her-2028-presidential-run-to-god/story/' },
     { date: '2026-12-30', text: 'Vice President Sotto calls the conviction “final and unappealable.” Duterte ally Jimmy Bondoc raises a possible quo warranto petition against Sotto; retired Justice Antonio Carpio says such a petition would be “dismissed outright.”', src: 'https://www.philstar.com/headlines/2026/12/31/2580129/sotto-saras-ouster-final-unappealable' },
+    { date: '2026-12-31', text: 'In The Hague, Duterte says politicians “profited from destroying my name” using government funds, without naming them, and calls the 2027 budget “for politicking.”', src: 'https://www.philstar.com/headlines/2027/01/01/2580285/politicians-divide-spoils-budget-sara' },
+    { date: '2027-01-29', text: 'Scheduled: arraignment in a separate grave-threats case against Duterte at the Quezon City Regional Trial Court, 8:30 a.m., per the Justice Department. She denies the allegations.', src: 'https://newsinfo.inquirer.net/2361070/doj-sara-dutertes-arraignment-on-grave-threats-set-for-january', future: true },
   ],
 };
 
 // Former President Rodrigo Duterte's crimes-against-humanity trial at the International Criminal Court.
 // Same shape as EL_TRIAL. Keep claims attributed; never present an allegation as a finding.
 const EL_ICC = {
-  asOf: '2027-01-01',
+  asOf: '2027-01-02',
   stage: 'The trial opened on November 30 in The Hague and Duterte pleaded not guilty. Five prosecution witnesses testified over nine hearing days; hearings resume on January 12, 2027, with shorter days that the judges ordered on December 17 after the defense cited his declining health.',
   brief: [
     'He faces three counts of crimes against humanity (murder and attempted murder) over drug-war killings from 2011 to 2019, when he was Davao City mayor and then president.',
